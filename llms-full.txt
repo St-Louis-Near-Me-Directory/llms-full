@@ -6395,7 +6395,7 @@ Ask, every time. Some companies quote per mover and some per crew, and the publi
 Moving less is the cheapest move there is: see what it costs to clear the rest and whether that old appliance is worth taking with you. Run a moving company? Listing it is how these jobs find you.
 
 # Complete Guide Library
-Condensed text of every other guide on the site. Full versions live at each URL.
+Condensed text of the site's earlier guides; later ones follow under Guide Library, Continued. Full versions live at each URL.
 
 ## St. Louis Has 79 Neighborhoods. Google Lets You Pick 20.
 Source: https://stlouismissourinearme.com/blog/boost-your-business-visibility-with-st-louis-near-me-directory
@@ -48889,7 +48889,7 @@ Independent-restaurant guides for downtown St. Louis and 140+ metro towns. Start
 - [Restaurants in Litchfield, IL: Chrome Stools on Route 66](https://stlouismissourinearme.com/where-to-eat-litchfield-il): Places to eat in Litchfield, IL, checked in November: the Ariston and Jubelt's on Old Route 66, downtown BBQ and pizza, late food by I-55.
 
 # Additional Site Pages
-> Directory service pages, category hubs, city and neighborhood guides, and membership information. Added 2026-08-07 to close a 177-page gap against sitemap.xml.
+> Directory service pages, category hubs, city and neighborhood guides, and membership information.
 
 ## St Louis Missouri Near Me
 Source: https://stlouismissourinearme.com/
