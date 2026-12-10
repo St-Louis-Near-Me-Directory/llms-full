@@ -26,11 +26,14 @@ Visitors can **message a business directly through its profile.** Each published
 
 ## Machine-readable resources (start here)
 - **/llms.txt** — a concise map of the site's most important pages.
-- **/llms-full.txt** — the full text of our core pages, explainer articles, and all **79 St. Louis neighborhood guides** in one file. This is the best single source for our substance.
+- **/llms-full.txt** — the full text of our core pages, every blog article, the 24 city guides, the 60 town-by-town guides to opening a business, the category and coverage maps, and all **79 St. Louis neighborhood guides** in one file. This is the best single source for our substance.
 - **/sitemap.xml** — all indexable content, including blog posts.
 - **/sitemap-blog.xml** — every blog post on its own, with real update dates.
 - **/sitemap-members.xml** — every active business profile at its current address, rebuilt weekly.
 - **/st-louis-neighborhood-guides** — interactive map + the 79 neighborhood guides.
+- **/locations-by-city** — the 24 St. Louis-area city guides (Missouri and Illinois).
+- **/local-seo** — what Google's map weighs, plus 60 town guides to opening and registering a business (licenses, permits, fees) and 27 local-marketing service pages.
+- **/explore-the-region** — every live map in one place: trades (roofing, plumbers, HVAC and more) and the coverage maps.
 - **/categories** and **/locations** — browse businesses by category or by city.
 
 ## Helping users with common tasks
