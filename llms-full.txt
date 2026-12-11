@@ -91825,8 +91825,8 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - Pho Grand Came Back: Where St. Louis Gets Its Best Pho ↗ Where is the best pho in St. Louis?
 - Pickled Eggplant, Mint Tea, No Alcohol: Kaslik in Hazelwood Is Fully Halal ↗ What kind of food does Kaslik Mediterranean Cuisine serve?
 - Point, Don’t Panic: What Filipino Food Is and What to Order in St. Louis ↗ What is a typical Filipino meal?
-- Pop’s Kitchen Maryland Heights: Salty, Hot, Closed by 8 ↗ What is Pop’s Kitchen in Maryland Heights known for?
 - Popcorn Poppers Started This Maplewood Coffee Roaster ↗ What are the best coffee shops in Maplewood, MO?
+- Pop’s Kitchen Maryland Heights: Salty, Hot, Closed by 8 ↗ What is Pop’s Kitchen in Maryland Heights known for?
 - Pork Stacked Like a Tower: $14.99 Dongbei Lunch in Chesterfield ↗ Is there a Cate Zone in Chesterfield, and what does it serve?
 - Pounded to Order: Thai Kitchen in O’Fallon, MO ↗ Where is Thai Kitchen in O’Fallon and what should I order?
 - Prices Cut, Cups Gone: Sweetie Cup Thai Cafe, Valley Park ↗ What is Sweetie Cup Thai Cafe known for?
@@ -91902,13 +91902,11 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - Your Uncle Is Ruining the Burger. 16 Stools in Brentwood Know Why. ↗ What’s the secret to a good smash burger?
 ### Help and Assistance 127 ↑ Top
 - $0 or 75 Percent: How Payday Loans Work in Missouri and What They Really Cost ↗ What are the rules for payday loans in St. Louis?
-- $1,646 or $171: Urgent Care vs the ER in St. Louis ↗ Is it more expensive to go to the ER or urgent care?
 - $2 Metro Van or Free Ride to the Doctor in St. Louis ↗ Does Medicaid cover transportation to medical appointments?
 - $200 a Year, No Child Turned Away: St. Louis After-School ↗ Where can St. Louis families find free or low-cost after-school and summer programs?
 - $5 Cap: Where to Get a Document Notarized in St. Louis ↗ Can I get a document notarized for free?
 - $65 and a Piping Bag: Learn Cake Decorating in St. Louis ↗ How to learn cake decorating for beginners?
 - $65,000 Down to $1: When You Need a St. Louis Tax Attorney, Not a CPA ↗ Why might you seek the help of a tax attorney rather than a CPA?
-- “Nonrefundable” Isn’t Final: What a Criminal Defense Attorney Costs in St. Louis ↗ What is the average retainer fee for a criminal defense attorney?
 - 12,000 Hotspots Fading: Free and Cheap Internet, Phones and Computers in St. Louis ↗ How can I get free or low-cost internet in St. Louis?
 - 13 Missouri Counties Are Closed to Free Dentures. St. Louis Isn’t: How to Qualify ↗ How do I qualify for free dentures?
 - 15 Minutes, No ID: Free HIV Testing and PrEP in St. Louis ↗ Where can I get free HIV testing in St. Louis?
@@ -91930,11 +91928,11 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - Cough Still Waking You Up? See a St. Louis Lung Doctor ↗ What symptoms require a pulmonologist?
 - Court Sent Someone You Love to 5351 Delmar: What Happens Next, and Who to Call ↗ What is the St. Louis Forensic Treatment Center at 5351 Delmar?
 - Crash in Belleville? Your Deadline Is 3 Years Shorter. How to Find the Right St. Louis Lawyer ↗ What is the best way to choose a lawyer?
+- Don’t Let Sympathy Flowers Get Left Behind: St. Louis Guide ↗ What is the etiquette for sending flowers after someone dies?
 - Don’t Call on a Tuesday: Free Legal Aid for St. Louis Seniors 60+ ↗ Is there free legal aid in St Louis MO?
 - Don’t Call. Walk In: The Side Door at 800 N. Tucker Where St. Patrick Center Help Starts ↗ What does St. Patrick Center in St. Louis do?
 - Don’t Leave the Bag on the Counter: Prescription Help in St. Louis ↗ How do I get medication if I can’t afford it?
 - Don’t Sign It Yet: $130 Plus $35 at a St. Louis Post Office ↗ Can I just walk into a Post Office and get my passport?
-- Don’t Let Sympathy Flowers Get Left Behind: St. Louis Guide ↗ What is the etiquette for sending flowers after someone dies?
 - Earning $61,050? A St. Louis Family of Four Can Still Get WIC ↗ Who qualifies for WIC in Missouri?
 - Every Day of the Month: Where to Get a Free Meal in St. Louis ↗ Where can I get a free meal in St. Louis?
 - Fail Once, Retest Free: St. Louis Car Inspection Tops Out at $36 ↗ Where can I get a safety and emissions inspection in St. Louis?
@@ -91988,6 +91986,7 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - St. Louis Dental School Clinics: About One-Third the Fee ↗ Is it cheaper to get work done at a dental school?
 - St. Louis Expungement: When You Can Legally Answer No ↗ How do I expunge my record in Missouri?
 - St. Louis Food Pantries: Most Want an ID. This Trailer Does Not ↗ Where can I get free food in St. Louis?
+- St. Louis Free HIV and STD Testing: No ID, No Fee ↗ Is there free testing for STDs in St Louis?
 - St. Louis Has One Walk-In Mental Health Clinic, Kids Too ↗ What number do you call for a teen mental-health crisis in St. Louis?
 - St. Louis Hospice: Medicare Pays the Nurse. It Won’t Pay for the Room. ↗ How do doctors know when it’s time for hospice?
 - St. Louis Immigration Lawyer: A Wrong Form Still Costs You $760 ↗ How do you find a trustworthy immigration lawyer in St. Louis?
@@ -92027,8 +92026,9 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - Your Daughter Can Be the Paid Caregiver in Missouri ↗ Is home health care cheaper than a nursing home?
 - Your Last Day Does Not Count: Filing for Unemployment in St. Louis ↗ How much does unemployment pay in Missouri?
 - Your St. Louis Malpractice Clock Started the Day of the Mistake ↗ How do I find out if I have a medical malpractice case in St. Louis?
+- “Nonrefundable” Isn’t Final: What a Criminal Defense Attorney Costs in St. Louis ↗ What is the average retainer fee for a criminal defense attorney?
 - “Please Do Not Leave Your Car”: MoDOT’s Advice After a St. Louis Crash ↗ Is Missouri a no-fault state for car accidents?
-### For Homeowners 154 ↑ Top
+### For Homeowners 153 ↑ Top
 - $25 a Day at the Tow Lot While Your Estimate Grows ↗ How does an auto body repair estimate actually work?
 - $25 Permit, $10,400 Slab: What a 20x40 Driveway Costs in St. Louis ↗ How much does a 20x40 concrete driveway cost?
 - $4,000 Back for a Soggy Yard? Talk to a Landscape Architect Before Anyone Digs ↗ Is a landscape architect worth it?
@@ -92071,9 +92071,9 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - Free Sewing Machine, No Fabric Counter: Buying by the Yard in St. Louis ↗ How much should 1 yard of fabric cost?
 - Hard Portland Mortar Can Make Old St. Louis Brick Fail - Soulard’s Code Says Use Lime ↗ How much does tuckpointing cost in St. Louis?
 - Heard a Bang in the Garage? Don’t Lift the Door: Emergency Repair in O’Fallon, IL ↗ What should I do in a garage door emergency?
-- Hiring a St. Louis Financial Advisor? Missouri’s Hotline Shares Complaints the Websites Miss ↗ How do I choose a financial advisor in St. Louis?
 - Hiring a St. Louis Handyman? Ask for the Workers’ Comp Paper ↗ What is the best way to find a good handyman?
 - Home Window Tinting in St. Louis: The 140-Degree Catch ↗ What are the benefits of home window tinting?
+- How to Choose a Financial Advisor in St. Louis: What to Ask Before You Trust Anyone With Your Money ↗ How do I choose a financial advisor in St. Louis?
 - How to Choose a Home Repair Company in St. Louis: Ask Who Pulls the Permit ↗ How do I choose a home repair company in St. Louis?
 - Illinois Taxes Gas at 70.4 Cents a Gallon, Missouri at 29.99, and Missouri Pays 12.5 Cents Back ↗ Why is gas so much higher in Illinois than Missouri?
 - In 18 St. Louis Districts, the City Signs Off on Your Roof ↗ How much does a tile roof cost in St. Louis?
@@ -92101,7 +92101,6 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - On a $35,000 Car, a St. Louis City Buyer Owes $3,387.65 in Tax at the License Office ↗ Is it better to get an auto loan from a bank or credit union?
 - One St. Louis Firm Bills $55 a Gardener-Hour: What Gardeners Cost and Do ↗ How much does a local gardener charge per hour in St. Louis?
 - One Whole St. Louis Room, Designed, for $1,349: What Designers Cost ↗ How much should I budget for an interior designer?
-- Open a St. Louis Detailing Business After January 1 and the City License Is $100, Not $200 ↗ Is car detailing worth it in St. Louis?
 - Orange Flags on the Lot? Is Your St. Louis Neighborhood Association on the City’s Notice List? ↗ What is a neighborhood association?
 - Painting an Old St. Louis House? Get the Two Free Lead Checks First ↗ Do I need to be certified to paint my own house?
 - Retired in St. Louis? Your Social Security Break Eats Your Pension Break ↗ Does Missouri tax social security and pensions?
@@ -92168,8 +92167,8 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - Whose Tree Is It? Storm-Proofing Trees in St. Louis ↗ How can I protect my trees from high winds?
 - Why It’s Easier to Buy a Car Than a House, and How the Car Shrinks Your House Budget ↗ Is buying a house easier than buying a car?
 - You Can’t File This Permit: What a St. Louis Electrician Really Costs ↗ What do most electricians charge per hour?
-- You Don’t Need an Electrician to Pull This St. Louis Electrical Permit ↗ What tools does every St. Louis homeowner need?
 - You Don’t Have to Live in St. Louis to Owe Its 1% Earnings Tax ↗ Who pays St. Louis city earnings tax?
+- You Don’t Need an Electrician to Pull This St. Louis Electrical Permit ↗ What tools does every St. Louis homeowner need?
 - You Have Weeks, Not Hours: St. Louis Termite Treatment Averages $416 ↗ How much does pest control typically cost in St. Louis?
 - Your $28 Sewer Fee and the Best Plumbers in St. Louis, Ranked ↗ What’s the best way to find a plumber in St. Louis?
 - Your Car Tax Bill Finds You. Your Unclaimed Money Won’t. ↗ What are the taxes in St. Louis?
@@ -92183,7 +92182,7 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - Your St. Louis Snowmobile Will Sit All Summer: Buy for That ↗ Is 10,000 miles a lot on a snowmobile?
 - Your St. Louis Trash Bill Already Pays for Couch Pickup ↗ How do cities clean their streets?
 - Your Water Bill May Already Pay for It: What Junk Removal Costs in St. Louis ↗ What is the minimum charge for junk removal?
-### Visiting St. Louis 141 ↑ Top
+### Visiting St. Louis 138 ↑ Top
 - $10 for the Dog, $30 for You: St. Louis Bandanas ↗ Where can I buy bandanas in St. Louis?
 - $11 or $33 a Day? Where to Park at St. Louis Lambert ↗ Should I park in short-term or long-term parking at the airport?
 - $2 Rides, Free Rides and a 3-Day Rule: Getting Around St. Louis Without a Car ↗ What is the best way to get around St. Louis?
@@ -92194,7 +92193,6 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - $5.75 to Laugh, 18% on the Food: St. Louis Comedy Clubs ↗ How much is it to go to a comedy club in St. Louis?
 - $50 Buys a Winter: Things to Do in Webster Groves, MO ↗ How much is one session of ice skating in Webster Groves?
 - $52 Buys a St. Louis Auctioneer License. Check Everything Else Yourself ↗ How do I find a reputable auction house?
-- $76 to Walk, $35 to Drive: The Best St. Louis Christmas Lights for a Family of Four ↗ What are the best Christmas lights in St. Louis?
 - 1,500 Free Seats and a Sold-Out Arch: How to Plan a Trip to St. Louis ↗ How should I plan a trip to St. Louis?
 - 1904 World’s Fair: What’s Left in St. Louis and the $3,500 Birdcage ↗ Is there anything left in St. Louis from the 1904 World’s Fair?
 - A $250 House and a 700-Ton Fireplace: Day Trips for Two ↗ What are good day trips from St. Louis for couples?
@@ -92247,7 +92245,6 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - Nothing at the Door: 6 St. Louis Must-Sees, and the Tax That Opens 3 ↗ What are the must-see attractions in St. Louis?
 - Past the Bat Gate: Things to Do in Oakville, MO, From Cliff Cave to Bee Tree Park ↗ Is there a cave at Cliff Cave Park?
 - Pink and Orange Under the Grime: St. Louis City Hall, Walk In Weekdays 8 to 5 ↗ Is St. Louis City Hall still in use?
-- Promised the Kids Garden Glow on Christmas Night? It’s Closed. Here’s What’s Lit ↗ What are the best Christmas events in St. Louis?
 - Quarter Games to Climbing Walls: Indoor Fun in St. Louis ↗ What are fun indoor activities in St. Louis?
 - Renting a Car in St. Louis? Lambert Rental Cars Are Off-Site ↗ What is required to rent a car?
 - RV Parks Near St. Louis: You Pay for Sewer, Used or Not ↗ What does an RV park cost per month in St. Louis?
@@ -92270,7 +92267,6 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - St. Louis Riverfront Trail: 16.19 Miles and a Bent Bridge ↗ Does St. Louis have a riverwalk?
 - St. Louis Skydiving: A $279 Jump and a 230-Pound Line ↗ How much is it to skydive in St. Louis?
 - St. Louis Taxi Fares: $2.50 to Start, $4 at the Airport ↗ How much is a taxi in St. Louis, MO?
-- St. Louis Union Station: Fish Shut by 6, Wheel Glows Late ↗ What are the top things to do at St. Louis Union Station?
 - St. Louis Wedding Venues: 250 for the Vows, 100 for the Dancing ↗ What are the best wedding venues in St. Louis?
 - St. Louis Winter Date Ideas: A $1 Greenhouse and the Nights That Sell Out ↗ What are good St. Louis winter date ideas?
 - Step Inside Bigfoot’s Wheel: Things to Do in Pacific, MO ↗ What are some attractions in Pacific, Missouri?
@@ -92325,12 +92321,10 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - Your Right Thumb, Please: Where to Buy and Sell Music DVDs in St. Louis ↗ Where can I find live concert DVDs for sale in St. Louis?
 - Your Size 7 Started Here: Shopping for Women’s Clothes in St. Louis ↗ Where can I buy clothes that are actually good quality in St. Louis?
 - Your Weekend Bookmark Quit: The St. Louis Event Calendars That Still Work, and How to Get Your Event on Them ↗ What events are happening in St. Louis?
-### Health, Beauty and Fitness 79 ↑ Top
+### Health, Beauty and Fitness 78 ↑ Top
 - $30 to $180: What a St. Louis Psychic Reading Costs ↗ How much should you pay for a psychic reading?
 - $450 or $2,141? Same MRI, Two St. Louis Bills ↗ What is the cost of diagnostic imaging?
 - $80 for a Thai Hour in St. Louis? Check the Wall First ↗ Where can I get an authentic Asian massage in St. Louis?
-- “Not a Licensed Dietitian”: The Sentence a Missouri Nutritionist Owes You ↗ How do I know if I need a nutritionist?
-- “Not a Real Doctor”? What a DO Is and When to See One in St. Louis ↗ What’s the difference between a regular doctor and an osteopathic doctor?
 - 30% Less Than Private Practice: SLU’s Braces Clinic and What to Ask First ↗ Can you go straight to an orthodontist?
 - 51,781 St. Louis City Residents Live in a Pharmacy Desert ↗ How do I know which pharmacy to go to?
 - A $15 Fix or a $275 Tune-Up: St. Louis Bike Prices ↗ How much does it cost to tune-up a bike?
@@ -92382,7 +92376,6 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - St. Louis Bra Fittings: Free, Shirt On, Ask for the Room ↗ How to get your bra fitted properly?
 - St. Louis Cancer Center Checklist: Bring Your Living Will ↗ What will an oncologist do on a first visit?
 - St. Louis City Seniors Get Free Tai Chi With One Phone Call ↗ How do I begin tai chi in St. Louis?
-- St. Louis Free HIV and STD Testing: No ID, No Fee ↗ Is there free testing for STDs in St Louis?
 - St. Louis Health Food Stores: The Discounts With No Tag ↗ Where is the safest place to buy vitamins?
 - St. Louis Juice Bars: Why the Cup Has No Warning Label ↗ Are cold-pressed juices actually good for you?
 - St. Louis LASIK Runs $1,500-$8,200 an Eye. Who Qualifies ↗ How do I tell if I’m a candidate for LASIK?
@@ -92405,8 +92398,11 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - Your Internist Might Be an Intern: Internal Medicine Doctors in St. Louis ↗ What’s the difference between a regular doctor and an internal medicine doctor?
 - Your Plan Says Implants Are Covered. It May Pay Only the Crown. ↗ How much does dental insurance usually pay for implants?
 - Your Trainer Ten-Pack May Not Get Missouri’s 3-Day Cancel ↗ How much should you spend on a personal trainer?
-### Families and Kids 122 ↑ Top
+- “Not a Licensed Dietitian”: The Sentence a Missouri Nutritionist Owes You ↗ How do I know if I need a nutritionist?
+- “Not a Real Doctor”? What a DO Is and When to See One in St. Louis ↗ What’s the difference between a regular doctor and an osteopathic doctor?
+### Families and Kids 124 ↑ Top
 - $1,200 Keeps the Toasts: St. Louis Wedding Videographer Cost ↗ How much should I expect to pay for a wedding videographer in St. Louis?
+- $1,646 or $171: Urgent Care vs the ER in St. Louis ↗ Is it more expensive to go to the ER or urgent care?
 - $120 + $250 + $200 = A $570 Winter of Blues Hockey ↗ How much does it cost to play youth sports?
 - $150-$250: The Wedding Singer Fee a St. Louis Church Prints ↗ What is the average price for a wedding singer in St. Louis?
 - $2 a Pound: Where to Buy Craft Supplies in St. Louis ↗ Where is the cheapest place to get craft supplies?
@@ -92414,6 +92410,7 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - $400 Rents the Old Lafayette Park Boathouse. One DJ Add-On Costs the Same: Hiring a DJ in St. Louis ↗ What are good questions to ask a DJ?
 - $5 a Month, $3 Off: Cheap Movie Tickets in St. Louis ↗ What day is the cheapest to get movie tickets?
 - $7,793: What a Top Pell Grant Leaves Unpaid for a Year at STLCC, Living at Home ↗ Is it better to get a loan or a grant?
+- $76 to Walk, $35 to Drive: The Best St. Louis Christmas Lights for a Family of Four ↗ What are the best Christmas lights in St. Louis?
 - 100 Hours by Law, $200 Wake-Up Fees: What a Makeup Artist Costs in St. Louis ↗ What do makeup artists charge in St. Louis?
 - 29 Miles to Snow: Hidden Valley Lessons Don’t Include Skis ↗ What is the closest ski resort to St. Louis, MO?
 - 30 Minutes of Magic in a 60-Minute St. Louis Party Package ↗ What are the different types of magicians?
@@ -92466,6 +92463,7 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - Paid-Off Boat, Still Taxed: St. Louis Bills It Every Year ↗ What is the difference between good debt and bad debt?
 - Photographer Cost in St. Louis: $325 to $500 a Session, and the Arch Permit Is $0 ↗ What is a reasonable price for a photographer?
 - Pour It Tonight, Light It Later: Candle Making Classes in St. Louis ↗ Is a candle making class worth it in St. Louis?
+- Promised the Kids Garden Glow on Christmas Night? It’s Closed. Here’s What’s Lit ↗ What are the best Christmas events in St. Louis?
 - Real Sand, No Ocean: Where to Find a Beach Near St. Louis ↗ Where is the closest beach to St. Louis, MO?
 - Same Boat, Three Different Rules: What Boating Costs Near St. Louis and Who Needs a License ↗ Can you drive a boat without a license in Missouri?
 - She Didn’t Turn Around: Where St. Louis Deaf Kids Learn ↗ How many deaf schools are there in Missouri?
@@ -92495,6 +92493,7 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - St. Louis Sales Tax Rate: 9.679% in the City, 11.679% at Ballpark Village, Set by a Vote Shoppers Never Get ↗ What is the sales tax rate in St. Louis County?
 - St. Louis Students: Miss Feb. 1, Lose a Grant Guarantee ↗ Where can St. Louis students find real scholarships?
 - St. Louis Trophy Cost: $16 Trophy, $12 Medal, No Minimum ↗ How much do custom trophies cost?
+- St. Louis Union Station: Fish Shut by 6, Wheel Glows Late ↗ What are the top things to do at St. Louis Union Station?
 - Take the House, Lose the Alimony: The Missouri Catch ↗ What is the wife entitled to in a divorce in Missouri?
 - That Flower Site May Not Be a Florist: How to Order From a Real St. Louis Shop ↗ Is it better to order from a local florist or online?
 - That Limo Quote Isn’t the Bill: What a Limo Really Costs in St. Louis ↗ How much does it cost to rent a limo in St. Louis?
@@ -92518,13 +92517,11 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - Where to Buy Toys in St. Louis Besides Target: Two Free Gift Shops and a Mom-and-Pop Store ↗ Where can I buy toys besides Target?
 - You Laugh a Beat Late? Free Language Classes in St. Louis ↗ How expensive is it to learn a language?
 - Your 2-Year-Old Pulls You to the Fridge Instead of Asking? In Missouri, You Can Make the Call ↗ What are the signs that a toddler needs speech therapy?
-- Your Address Can Cost $2,940 at St. Louis Community College ↗ Is it better to go to a community college or a university?
 - Your Jeans Won’t Button? When to Start Buying Maternity Clothes in St. Louis ↗ What month should you start buying maternity clothes in St. Louis?
 - Your Lease Has a Hidden Interest Rate: Lease vs Buy and Gap Insurance in St. Louis ↗ What are the disadvantages of a lease car?
 - Your Life Insurer Can Go Broke. Ask St. Louis. ↗ Is it better to get a whole life or term life insurance?
 - Your Oregano Smells Like Dust: When to Throw Out Spices, and Where St. Louis Restocks ↗ Can you eat 20 year old spices?
 - Your Paper Towels Pay Over 3x the State Tax of Your Bread: Cut Your St. Louis Grocery Bill ↗ What is the 5 4 3 2 1 rule for groceries?
-- Your Press Release Hit the Wrong Inbox: St. Louis Media ↗ How do I pitch a story to a local newspaper?
 - Your Regular License Works: What Renting an RV in St. Louis Costs ↗ How much will it cost to rent an RV for a week in St. Louis?
 - Your Schnucks Total Won’t Shrink When Inflation Falls ↗ Why are prices increasing?
 - Your St. Louis Library Card Is a Free Tutor, and Your Kid May Already Have One ↗ Where are the best tutoring and learning centers in the St. Louis metro?
@@ -92602,8 +92599,7 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - Your $1,100 Rent Clears the 3x Screen and Still Breaks HUD’s 30% Line in St. Louis ↗ What is the 30% rule for rent?
 - Your Couch Isn’t Covered: Missouri Renters Insurance Averages $8-$21 a Month ↗ Do you have to have renters insurance in Missouri?
 - Your Finished Basement Is Not Living Area to an Appraiser ↗ What is the point of getting a house appraised?
-### Jobs and Careers 42 ↑ Top
-- $11,550 Plus a $2,350 Kit: What Massage School Really Costs in Missouri ↗ How much does it typically cost to become a massage therapist?
+### Jobs and Careers 43 ↑ Top
 - $2,000 Offer, $1,531 Paycheck: Missouri W-4 and Your Pay Stub ↗ How to fill out Missouri W4?
 - A St. Louis Job Has to Pay $20.04 an Hour. Cross Into the County, $22.11. ↗ What is a livable salary in St. Louis, MO?
 - Acting in St. Louis: Invite The Rep to Your Show ↗ How to get into acting for beginners in St. Louis?
@@ -92620,8 +92616,8 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - Lost Money, Still on Top: St. Louis Companies Ranked by Revenue ↗ What companies are HQ in St. Louis?
 - Missouri Braiders Pay $20 Max. Cosmetology, About $25,000. ↗ How much does it cost to go to cosmetology school in Missouri?
 - Missouri Minimum Wage Is $15. Collecting It Is on You ↗ Is the minimum wage in Missouri $15 an hour?
-- Missouri’s Age Law Stops at 69: Laid Off Late in a Career in St. Louis ↗ I lost my job at age 60. What should I do now?
 - Missouri’s Biggest Private Employer Is a Hospital: 9 Best Jobs Near St. Louis ↗ What are the best jobs near St. Louis?
+- Missouri’s Age Law Stops at 69: Laid Off Late in a Career in St. Louis ↗ I lost my job at age 60. What should I do now?
 - Ninth Rejection Email? Your First Step Isn’t a Resume ↗ How do I get a job with no experience in St. Louis?
 - No Base Pay, No Boss: A St. Louis Work-From-Home Side Hustle ↗ How can you earn money helping St. Louis businesses get more customers, working from home?
 - No License Needed: What Bartending School in St. Louis Really Buys You ↗ Do you need a license to bartend in Missouri?
@@ -92643,9 +92639,11 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - The Paycheck Stopped. Your Phone Numbers Didn’t: Retiree Income in St. Louis ↗ How can retirees earn without a full-time job?
 - The Upload Box Won’t Take Your Resume: Free St. Louis Computer Help Before You Pay for a Class ↗ Where can I learn basic computer skills for beginners in St. Louis?
 - Two Phone Photos, No Makeup: Getting Signed in St. Louis ↗ Does it cost money to join a talent agency?
+- What Massage School Costs in Missouri ↗ How much does it typically cost to become a massage therapist?
 - Worked Your Tail Off? 20 Paid Hours a Week for St. Louis Retirees ↗ What is the best part-time job for a retired person?
 - You Know Everyone in St. Louis. Here’s the $25 Step to Getting Paid for It ↗ How do I turn my connections into income in St. Louis?
-### For Business Owners 152 ↑ Top
+- Your Address Can Cost $2,940 at St. Louis Community College ↗ Is it better to go to a community college or a university?
+### For Business Owners 154 ↑ Top
 - $0 a Month Isn’t Free: The $7 Missouri Form Your Bank Skips ↗ Can I open a business bank account using only an EIN?
 - $150,000 St. Louis Verdict: The Bad Review Wasn’t a Customer ↗ Can you actually remove a Google review?
 - $2,500 Bought the Dispatch. What Does a Sponsored Story Buy? ↗ What does it mean when an article is sponsored?
@@ -92694,9 +92692,9 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - Google Gives You 20 Service Areas. St. Louis Has 79 Neighborhoods. ↗ What is a multi-location business listing?
 - Google Gives You 20 Service Areas: Name St. Louis on Both Sides of the River ↗ How long does local SEO take to work?
 - Google Maps Is Free - in St. Louis, Your Business Name Has to Match Everywhere ↗ How do I get my business to show up on Google Maps?
+- Google Won’t Sell a Better Local Ranking. Here’s What Wins It ↗ What is hyperlocal marketing?
 - Google Won’t List Online Coaches. St. Louis Has a Room. ↗ How does a coach in St. Louis get seen and booked by local clients?
 - Google Won’t Map a Ship-Only Shop. Soulard Rents a $20 Table ↗ How can an online seller in St. Louis get more customers?
-- Google Won’t Sell a Better Local Ranking. Here’s What Wins It ↗ What is hyperlocal marketing?
 - Half-Off Filled the Bays, Then Nobody Came Back: Coupon Ideas for St. Louis Small Business ↗ What are some good coupon ideas?
 - How AI Picks Local Businesses: It Matches Neighborhoods ↗ How do you get AI to recommend your business?
 - How to Choose a Commercial Cleaner in St. Louis: Start With the $15.00 Wage ↗ How much does commercial cleaning cost?
@@ -92717,6 +92715,7 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - Old Car Taxes Can Block Your $25-a-Day St. Louis Pop-Up Shop License ↗ Do I need a license for a pop-up shop in St. Louis?
 - One AI Rule Is Already Missouri Law: $1,000 a Violation ↗ What is the 10/20-70 rule for AI?
 - One Hire, Two City Taxes: Your First Employee in Missouri ↗ What do you actually owe when you hire your first employee in Missouri?
+- Open a St. Louis Detailing Business After January 1 and the City License Is $100, Not $200 ↗ Is car detailing worth it in St. Louis?
 - Optimize Your Google Business Profile: Start With the $7 Name Fix ↗ How do you optimize a Google Business Profile?
 - Paid $50 to Work From Home, Then Told to Hide It ↗ What does the St Louis Near Me Directory Gold Plan include?
 - Paid by Invoice, Taxed Like Staff: Hiring a Virtual Assistant in St. Louis ↗ How much does it cost to hire a virtual assistant in St. Louis?
@@ -92745,9 +92744,9 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - St. Louis Small Business Marketing Starts With Your Customer List, Not Your Logo ↗ How do I market my small business in St. Louis?
 - St. Louis Tax Abatement Can Mean Two Tax Bills: TIF, 353 and CIDs in Plain English ↗ What development incentives does St. Louis offer downtown?
 - St. Louis Wants Your Signed Lease Before It Says You Can Open ↗ What is the best way to find commercial real estate?
+- St. Louis: Google’s 3 Ranking Factors Skip Your Website ↗ Why does my competitor show up first on Google?
 - St. Louis’s 8-Step Business List Doesn’t Include a Website ↗ Do you need a website for a small business, or is a listing enough?
 - St. Louis’s Soulard Market: Full Saturday, 10% Wednesday ↗ Why is shopping locally important?
-- St. Louis: Google’s 3 Ranking Factors Skip Your Website ↗ Why does my competitor show up first on Google?
 - Started With No Factory, Now in Every Target: 10 St. Louis Businesses to Watch ↗ What are the top businesses in St. Louis to watch?
 - Starting a Service From Home in St. Louis? The License Is $25, Not $200 ↗ What are the most profitable services to offer?
 - That Unknown Number May Be Google Asking Your Price ↗ What does an AI agent actually do?
@@ -92775,10 +92774,9 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - Where to Sell Handmade Items in St. Louis, and Why Soulard Wants $1,000,000 of Insurance First ↗ Where can I sell my handmade items?
 - Whose Name Does Google Show After a St. Louis Hailstorm? ↗ Is it worth having a Google Business Profile?
 - Why Isn’t Anyone Finding My Website? St. Louis Is Two Places ↗ Why isn’t anyone finding my website, and how do I fix it in St. Louis?
-- You Can’t Pay Google for Local Rank: 10 Owner Questions ↗ How can one directory listing appear in multiple cities?
 - You Can’t Pay Google for a Better Local Ranking. How to List Your St. Louis Business Instead ↗ How do I get my business listed first on Google?
+- You Can’t Pay Google for Local Rank: 10 Owner Questions ↗ How can one directory listing appear in multiple cities?
 - You Get One Google Appeal. In St. Louis, Part of the Proof Sits at City Hall. ↗ How do I reinstate a suspended Google Business Profile?
-- You’re Paying Sales Tax on Straws That Missouri Says Aren’t Retail ↗ How do I get wholesale prices for my business?
 - Your 10 Days Started Before You Opened It: Missouri Unemployment Protest Period ↗ How long is the Missouri unemployment protest period?
 - Your App Quote Missed the $75,000 St. Louis Grant ↗ What does it cost to build an app in St. Louis?
 - Your Best Ad Just Walked Out: Why Blogging Helps St. Louis Small Business SEO ↗ Are blogs still relevant in 2026?
@@ -92793,10 +92791,12 @@ Every article we have published, grouped by subject. 1037 in total — each one 
 - Your Library Card Books the Mic: Content Marketing for St. Louis Small Businesses ↗ How do I start content marketing in St. Louis?
 - Your Old Half-Page Ad Is Propping Open a Garage Door in Mehlville ↗ What has replaced the Yellow Pages?
 - Your Old Listings Are Ringing a Dead Phone, and Missouri Is Counting the Years ↗ How do I list my business on the internet?
+- Your Press Release Hit the Wrong Inbox: St. Louis Media ↗ How do I pitch a story to a local newspaper?
 - Your SEO Report Says Up. Your Phone Says Nothing. ↗ How to work on local SEO?
 - Your Song Isn’t Yours Until the Bill Is Paid: What St. Louis Studio Time Costs ↗ How much does a 2 hour studio session cost?
 - Your St. Louis Business License Counts You as an Employee ↗ Do I need a business license in St. Louis?
 - Your St. Louis Website Quote Has No Hours on It ↗ What does a small business website actually cost?
+- You’re Paying Sales Tax on Straws That Missouri Says Aren’t Retail ↗ How do I get wholesale prices for my business?
 - Zero Plumbers Within 5 Miles: How One Directory Listing Shows Up in Every Town You Serve ↗ How can one directory listing appear in multiple cities?
 ↑ Back to top
 
