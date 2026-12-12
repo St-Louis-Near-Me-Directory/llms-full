@@ -37222,7 +37222,7 @@ Source: https://stlouismissourinearme.com/about/privacy
 
 ### St Louis Near Me Directory
 ### Privacy Policy
-Version 2.6 · Effective: September 5, 2025 · Updated: October 31, 2026
+Version 2.7 · Effective: September 5, 2025 · Updated: December 12, 2026
 Popular Products Club, LLC dba St Louis Near Me Directory 12685 Dorsett Rd 31356, Maryland Heights, MO 63043 Phone:  (314) 756-8500 Text us: (314) 270-1952 Email: directory@stlouismissourinearme.com
 ### Table of Contents
 - Quick Answers (FAQ)
@@ -37308,7 +37308,7 @@ What we do NOT do.
 - We do not share your information with third-party advertisers or ad networks.
 - We do not run third-party display, banner, or sponsored advertising on the Service.
 - We do not share, sell, or rent postal mailing lists with marketers, businesses, or any third party.
-- We do not allow third-party trackers (other than the analytics and operational service providers we use ourselves) to collect information from our Service.
+- We do not allow third-party trackers (other than the Google, Microsoft and Meta tools named in Section 9) to collect information from our Service.
 ### 6. AI AGENTS, SOFTWARE TOOLS & THIRD-PARTY PLATFORM ACCESS
 The Service uses proprietary and licensed AI agents and software tools to deliver paid plan features — including Google Business Profile management, social media posting, citation building, content publishing, and the establishment of digital properties on approved platforms.
 For Platinum, Diamond, and Authority Tier plans, when you authorize us to access your Google Business Profile via OAuth (or similar authorization protocols) and your social media accounts, our AI agents and software tools may:
@@ -37338,7 +37338,12 @@ We use cookies for:
 - Analytics — understanding how the Service is used so we can improve it.
 - Performance — loading the site faster on repeat visits.
 Most browsers accept cookies automatically, but you can configure your browser to decline cookies or notify you when cookies are being sent. If you decline cookies, some features of the Service may not work properly — you may not be able to sign in, complete purchases, or use certain interactive features.
-We do not currently use third-party advertising cookies or behavioral retargeting cookies. If this changes in the future, we will update this Privacy Policy and notify users.
+Tools from Google, Microsoft and Meta. Our pages load three outside tools that use cookies or similar technology:
+- Google Analytics counts visits and the links people click, so we can see which pages help people.
+- Microsoft Clarity records how visitors scroll, click and move through a page, so we can find what’s confusing and fix it.
+- The Meta Pixel tells Meta (Facebook and Instagram’s parent company) that you visited our pages.
+We don’t buy ads on Google, Facebook, Instagram or any other social media, and we don’t use these tools to follow you around the internet with our ads. Each company collects this information under its own privacy policy, and Google and Meta may connect it to your accounts with them and use it for their own purposes. You can block these tools with your browser’s privacy settings or a content blocker, and Google offers an opt-out add-on . If we ever start buying ads, we’ll update this Privacy Policy first.
+Do Not Track. Our site doesn’t change what it does when your browser sends a Do Not Track signal. The tools above may collect information about your visits over time and across other websites.
 ### 10. THIRD-PARTY WEBSITES
 The Service may contain links to third-party websites operated by other companies, including member profile links, social media platforms, payment processors, and external resources. This Privacy Policy applies only to the Service. Once you click a link to a third-party site, that site’s privacy practices govern. We have no control over and assume no responsibility for the content, privacy policies, or practices of third-party sites.
 We encourage you to review the privacy policies of any third-party site you visit through links from the Service.
