@@ -1240,130 +1240,107 @@ About 2.8 million, which makes it the 23rd-most populous metro area in the US, a
 ### How many small businesses are in the United States of America?
 36,207,130, according to the SBA Office of Advocacy, and 99.9% of all US businesses are small. Most have no staff at all: 82.3% have no employees, close to the four in five seen across the St. Louis metro.
 
-## Eureka MO County, Wildwood and Local Business Gaps
+## Wildwood Wants Ramen. No Shop Within 5 Miles Is Making It.
 Source: https://stlouismissourinearme.com/st-louis-small-business-statistics/eureka-wildwood-mo
-
-### Eureka MO County and Wildwood: 370 Ramen Searches a Month, No Shop Within 5 Miles
-Quick answer How big is Wildwood, Missouri?
-Wildwood, Missouri, in St. Louis County, covers 66.7 square miles and has 35,133 residents, about 527 people per square mile, according to Census Reporter. Eureka fits 13,081 people into 11.2 square miles. Spread that thin, Wildwood averages about 370 Google searches a month for ramen and 370 for pho and Vietnamese food, with neither within 5 miles.
-Keep reading ↓
-370. That’s how many Google searches for ramen Wildwood averages in a month, and pho and Vietnamese food draw another 370. Google Maps shows no ramen shop and no Vietnamese restaurant within 5 miles. Somebody wants hot broth after a long shift, types the question, and the map answers with a drive. In Eureka, the miss is plumbing: 200 searches a month and only 7 plumbers within 5 miles.
+How big is Wildwood, Missouri?
+Wildwood, Missouri, in St. Louis County, covers 66.7 square miles and has 35,133 residents, about 527 people per square mile, according to Census Reporter. Eureka fits 13,081 people into 11.2 square miles, and the Census Bureau lists it in two counties, St. Louis and Jefferson.
+Hot broth after a long shift. That’s the whole wish: the lid comes off, steam fogs your glasses, and the first spoonful burns a little on the way down. Somebody in Wildwood types “ramen near me,” and the map answers with a drive. Wildwood averages about 370 Google searches a month for ramen, and pho and Vietnamese food draw another 370, yet Google Maps shows no ramen shop and no Vietnamese restaurant within 5 miles.
+Nobody here is short on customers. What fails them is the old rule that a real business needs a storefront, a lease and a lit sign before anyone can find it. If you can keep a pot of broth simmering all Sunday, those searches are already looking for you. The map just can’t point to a kitchen it has never been shown.
 ### How big is Wildwood, Missouri?
-Wildwood, in St. Louis County, covers 66.7 square miles and is home to 35,133 people, about 527 per square mile, according to Census Reporter . Eureka is the compact one: 13,081 people on 11.2 square miles, or 1,172.2 to the square mile. The Census Bureau lists it in two counties, St. Louis and Jefferson.
-That spread is why “within 5 miles” can come up empty. We count the businesses inside a 5-mile circle around each town’s Census center point, and in Wildwood that circle holds no ramen shop and no pho.
-Got a business idea for Wildwood or Eureka? Run your town and business type through our free What’s missing in your town check before you spend a dollar on a lease.
-If you clear drains, open locks, cut hair, set lashes or fix cars within a short drive of these two towns, those searches are already looking for you. A Gold listing on St Louis Near Me Directory carries up to 10 categories and 40 location tags, so a shop a town over can reach both towns without a second storefront. No public address is required, and home-based is welcome. It’s under a dollar a day, with a 7-day trial and no charge until day 8. See who AI names instead of you . Refuse to be invisible.
+Wildwood, in St. Louis County, covers 66.7 square miles and is home to 35,133 people, about 527 per square mile, according to Census Reporter. Eureka is the compact one: 13,081 people on 11.2 square miles, or 1,172.2 to the square mile. It’s also a two-county town: the Census Bureau lists it in both St. Louis and Jefferson counties.
+Spread that wide, Wildwood’s 5-mile circle holds no ramen shop and no pho. No steam fogging a front window, no broth smell clinging to your coat on the way out. After a long shift the nearest bowl is a drive, and a drive is where a craving gives up and turns into cereal at the counter.
+### Before the lease: the first calls in Wildwood and Eureka
+The first call happens at the kitchen counter, pen in hand, coffee going cold. None of it needs a storefront on day one, just a phone, a checkbook and the right office.
+Read that catch twice: the $35 test means cooking in an approved kitchen, never at home. Then taste the competition. Drive to the nearest ramen counter and time the ride back, the bowl going lukewarm on the passenger seat. If your pot comes back scraped clean at the end of the first day, that’s your answer. Know the friend whose broth simmers all Sunday? Send them this.
+Eureka’s miss runs wetter. Water spreading across a basement floor doesn’t wait for a plumber from the next town, and Eureka logs 200 plumber searches a month with only 7 plumbers within 5 miles. Home-based businesses in Eureka, the plumber with wet boots by the door included, need no city business license at all. The wall was never the 7 plumbers already within 5 miles. It’s the old belief that a real business starts with a lease.
+### Searched for, not found nearby
+Wildwood’s underserved list starts with hair, the grown-out cut and the overdue color: 640 searches a month against 34 salons within 5 miles, 2.16 times the normal searching per nearby business. Auto repair, the check-engine light that won’t go dark, runs close behind at 350 searches and 25 shops, 2.09 times the norm.
+Wildwood: underserved business types:
+- Hair salon: Monthly searches 640; Within 5 miles 34; Within 10 miles 216
+- Vietnamese and pho: Monthly searches 370; Within 5 miles 0; Within 10 miles 0
+- Ramen shop: Monthly searches 370; Within 5 miles 0; Within 10 miles 1 shop
+- Auto repair: Monthly searches 350; Within 5 miles 25; Within 10 miles 141
+- Eyelash extensions: Monthly searches 70; Within 5 miles 1 business; Within 10 miles 14
+Sources: Google Ads search volume (12-month average, October 2025 to September 2026) and Google Maps listings, both pulled through DataForSEO and counted for St Louis Near Me Directory’s What’s missing in your town check.
+Eureka’s list is mostly food nobody within 5 miles serves: an Indian restaurant draws 190 searches a month, with none within 5 miles and 10 within 10. For plumbers, searching runs nearly five times the normal rate per nearby business.
+Eureka: underserved business types:
+- Plumber: Monthly searches 200; Within 5 miles 7; Within 10 miles 47
+- Indian restaurant: Monthly searches 190; Within 5 miles 0; Within 10 miles 10
+- Thai restaurant: Monthly searches 60; Within 5 miles 0; Within 10 miles 5
+- Ramen shop: Monthly searches 50; Within 5 miles 0; Within 10 miles 0
+- Vietnamese and pho: Monthly searches 40; Within 5 miles 0; Within 10 miles 0
+- Locksmith: Monthly searches 40; Within 5 miles 2; Within 10 miles 24
+Sources: Google Ads search volume (12-month average, October 2025 to September 2026) and Google Maps listings, both pulled through DataForSEO and counted for St Louis Near Me Directory’s What’s missing in your town check.
 ### Eureka MO county, population and income
 Wildwood has the money: a median household income of $161,060 against Eureka’s $108,394.
 QuickFacts counts 392 employer firms in Eureka and 530 in Wildwood, and women own 322 of Wildwood’s.
-Eureka and Wildwood at a glance
-Measure Eureka Wildwood
-County St. Louis and Jefferson St. Louis
-Population 13,081 35,133
-Land area 11.2 square miles 66.7 square miles
-People per square mile 1,172.2 526.9
-Median household income $108,394 $161,060
-Population change since the last Census (estimate) +13.5% -0.9%
-Employer firms 392 530
-Sources: Census Reporter profiles of Eureka and Wildwood (ACS 2024 5-year); U.S. Census Bureau QuickFacts for Eureka and Wildwood (population estimates April 2020 to July 2024; employer firms, reference year 2022); counties from the Census Bureau’s Missouri place codes .
-### Searched for, not found nearby
-Wildwood’s underserved list starts with hair: 640 searches a month against 34 salons within 5 miles, 2.16 times the normal searching per nearby business. Auto repair runs close behind at 350 searches and 25 shops, 2.09 times the norm.
-Wildwood: underserved business types
-Business type Monthly searches Within 5 miles Within 10 miles
-Hair salon 640 34 216
-Vietnamese and pho 370 0 0
-Ramen shop 370 0 1
-Auto repair 350 25 141
-Eyelash extensions 70 1 14
-Sources: Google Ads search volume (12-month average, October 2025 to September 2026) and Google Maps listings, both pulled through DataForSEO and counted for St Louis Near Me Directory’s What’s missing in your town check.
-Eureka’s list is mostly food nobody within 5 miles serves: an Indian restaurant draws 190 searches a month, with none within 5 miles and 10 within 10. For plumbers, searching runs nearly five times the normal rate per nearby business.
-Eureka: underserved business types
-Business type Monthly searches Within 5 miles Within 10 miles
-Plumber 200 7 47
-Indian restaurant 190 0 10
-Thai restaurant 60 0 5
-Ramen shop 50 0 0
-Vietnamese and pho 40 0 0
-Locksmith 40 2 24
-Sources: Google Ads search volume (12-month average, October 2025 to September 2026) and Google Maps listings, both pulled through DataForSEO and counted for St Louis Near Me Directory’s What’s missing in your town check.
+Eureka and Wildwood at a glance:
+- County: Eureka St. Louis and Jefferson; Wildwood St. Louis
+- Population: Eureka 13,081; Wildwood 35,133
+- Land area: Eureka 11.2 square miles; Wildwood 66.7 square miles
+- People per square mile: Eureka 1,172.2; Wildwood 526.9
+- Median household income: Eureka $108,394; Wildwood $161,060
+- Population change since the last Census (estimate): Eureka +13.5%; Wildwood -0.9%
+- Employer firms: Eureka 392; Wildwood 530
+Sources: Census Reporter profiles of Eureka and Wildwood (ACS 2024 5-year); U.S. Census Bureau QuickFacts for Eureka and Wildwood (population estimates April 2020 to July 2024; employer firms, reference year 2022); counties from the Census Bureau’s Missouri place codes.
 ### Who could fill the gaps?
-No storefront needed. Plumbers and locksmiths work out of a truck, and Eureka has just 7 plumbers and 2 locksmiths within 5 miles. Both trades can run from home, and water spreading across a basement floor doesn’t wait for a plumber from the next town. In Wildwood, a lash artist faces 1 competitor within 5 miles and could start in a rented suite or go mobile.
-A kitchen first, a lease later. Ramen, pho, Thai and Indian food need a kitchen, not a signed lease on day one. Test with a pop-up, a food truck or catering, and watch who comes back for seconds.
+A van, not a storefront. The locksmith call comes from a dark driveway, keys on the seat, doors locked. Eureka has just 2 locksmiths within 5 miles to take it, and just 7 plumbers for the basement calls. Both trades run out of a vehicle. In Wildwood, a lash artist faces 1 competitor within 5 miles and can go mobile, since Wildwood’s home license keeps customers away from the house.
+A pop-up before a lease. Ramen, pho, Thai and Indian food need a kitchen, not a signed lease on day one. Test the bowl at an event under the County’s $35 temporary permit, or cater, and watch who comes back for seconds.
 A full street with room left. Hair and auto repair in Wildwood already have dozens of shops within 5 miles, yet searching runs about twice the normal rate per business. The fight there is over who neighbors see first.
 Check any row before you bet money on it. Drive the area. Call the businesses farther out and ask how soon they can come. Ask neighbors where they go now. A gap is a lead, never a promise.
-The searches are already typed. The only question is who AI names instead of you .
 ### Questions people ask about Eureka and Wildwood
 ### Is Wildwood, MO expensive to live?
-For housing, yes: Wildwood’s median home value is $495,800, about double the St. Louis metro’s $244,800, according to Census Reporter .
+For housing, yes: Wildwood’s median home value is $495,800, about double the St. Louis metro’s $244,800, according to Census Reporter.
 ### Is Eureka, MO a good place to live?
 By the Census numbers, Eureka is growing and out-earning the region: its population is up 13.5% since the last Census, and its median household income of $108,394 is about 1.4 times the St. Louis metro’s $80,196.
 ### What are the demographics of Eureka, MO?
-Eureka runs a bit younger than the region, with a median age of 37.5 against 39.9 across the St. Louis metro, per Census Reporter . Just over half, 52.5%, hold a bachelor’s degree or higher, and 4.8% are foreign-born.
+Eureka runs a bit younger than the region, with a median age of 37.5 against 39.9 across the St. Louis metro, per Census Reporter. Just over half, 52.5%, hold a bachelor’s degree or higher, and 4.8% are foreign-born.
 ### What is the average household income in Wildwood, Missouri?
-Census Reporter publishes the median, not the average: $161,060 per household, about double the St. Louis metro’s $80,196. Per person, income runs $75,366.
+Census Reporter reports the median: $161,060 per household, about double the St. Louis metro’s $80,196. Per person, income runs $75,366.
 ### How to get an LLC license in Missouri?
-A Missouri LLC is created by filing articles of organization with the Secretary of State , and you can file online. Per the state’s startup guide , most businesses then register with the IRS for a federal employer identification number and with the Missouri Department of Revenue for taxes such as sales tax.
-How we counted. Demand is Google Ads’ 12-month average of monthly searches via DataForSEO; supply is Google Maps listings within 5 and 10 miles of each town’s Census center point. Underserved means at least twice the normal searching per nearby business, or 40+ searches a month with none within 5 miles ( full method ).
-Keep digging:
-- St. Louis small business statistics
-- What’s missing in your town
-- Fenton and High Ridge small business statistics
-- Arnold small business statistics
-- Wentzville small business statistics
-- Florissant small business statistics
-Reporters and researchers: you’re welcome to quote these figures with credit to St Louis Near Me Directory and a link to this page. Need a town or business type we didn’t cover? Call Lane Forman at (314) 756-8500 .
+A Missouri LLC is created by filing articles of organization with the Secretary of State, and you can file online. Per the state’s startup guide, most businesses then register with the IRS for a federal employer identification number and with the Missouri Department of Revenue for taxes such as sales tax.
+How we counted. Demand is Google Ads’ 12-month average of monthly searches via DataForSEO; supply is Google Maps listings within 5 and 10 miles of each town’s Census center point. Underserved means at least twice the normal searching per nearby business, or 40+ searches a month with none within 5 miles (full method).
 
-## Fenton MO County, Income and Business Gaps vs. High Ridge
+## Pant Legs Puddling Over Your Shoes, and No Tailor Within 5 Miles of High Ridge
 Source: https://stlouismissourinearme.com/st-louis-small-business-statistics/fenton-high-ridge-mo
-
-### Fenton MO County and Income vs. High Ridge: 1 Business Gap vs. 9
-Quick answer What is the average income in Fenton, Missouri?
+What is the average income in Fenton, Missouri?
 Fenton’s median household income is $101,000, according to Census Reporter, about 25 percent higher than the St. Louis metro’s $80,196 and about 1.4 times Missouri’s $70,702. Counted per person, Fenton’s per capita income is $50,479. High Ridge, in Jefferson County, comes in at $70,917, about the same as Missouri overall.
-Keep reading ↓
-Fenton, in St. Louis County: a $101,000 median household income and one business gap. High Ridge, in Jefferson County: $70,917 and nine. The two towns hold almost the same number of households, 1,612 and 1,593. In High Ridge, someone looks up a nail salon about 290 times a month, phone in one hand, chipped polish on the other, and Google Maps shows 7 salons within 5 miles.
+Pins in the cuff, the wedding on Saturday, and the pant legs still puddle over your good shoes. In High Ridge, that hem means a drive: people look up a tailor about 40 times a month, and Google Maps shows none within 5 miles.
 ### What is the average income in Fenton, Missouri?
-Fenton’s median household income is $101,000, according to Census Reporter . That’s about 25 percent higher than the St. Louis metro’s $80,196 and about 1.4 times Missouri’s $70,702. Counted per person, Fenton’s per capita income is $50,479.
-High Ridge, in Jefferson County, comes in at $70,917 , about the same as Missouri overall. In these two towns, the bigger paychecks aren’t where the openings are. Fenton’s searches and businesses came out about right for 27 of the 50 business types we checked, while High Ridge came out with nine gaps.
-Fenton has one gap. High Ridge has nine. Check your own town .
-### Fenton MO county and High Ridge, side by side
-Fenton spreads 4,088 people over 6.3 square miles; High Ridge fits 3,714 into 3.8. Housing shows the split: the median owner-occupied home is valued at $374,500 in Fenton and $172,200 in High Ridge.
-By the Bureau of Labor Statistics count, St. Louis County holds 48,068 business establishments and Jefferson County 4,829.
-Fenton and High Ridge at a glance
-Measure Fenton High Ridge
-Population 4,088 3,714
-Households 1,612 1,593
-Area (square miles) 6.3 3.8
-Median household income $101,000 $70,917
-Per capita income $50,479 $36,709
-Median value of owner-occupied homes $374,500 $172,200
-County St. Louis County Jefferson County
-Business establishments in that county 48,068 4,829
-Sources: Census Reporter profiles of Fenton and High Ridge (ACS 2024 5-year data); US Census Bureau Missouri place codes for the counties; Bureau of Labor Statistics county establishments, fourth quarter 2025.
+Fenton’s median household income is $101,000, according to Census Reporter. That’s about 25 percent higher than the St. Louis metro’s $80,196 and about 1.4 times Missouri’s $70,702. Counted per person, Fenton’s per capita income is $50,479.
+High Ridge comes in at $70,917, about the same as Missouri overall. Fenton’s paychecks already have their shops: 27 of the 50 business types we checked came out about right there.
+### Before you sign a lease in High Ridge or Fenton
+Each gap is a lead to check, never a promise. Do the checking from the driver’s seat and the kitchen table:
 ### Where the searches outrun the shops
+Nail salons lead. In High Ridge, someone looks one up about 290 times a month, phone in one hand, chipped polish on the other, and Google Maps shows 7 salons within 5 miles, more than twice the usual searching per nearby business. Then barbers: the buzz of clippers at your neck, 130 searches a month, 5 shops within 5 miles, nearly three times the usual demand per shop.
+Then come the bowls. Ramen and Thai each draw 50 searches a month in High Ridge and pho draws 40, with none of the three within 5 miles, so a cold-night craving for broth ends in a drive. Fenton’s one gap is the same steaming bowl: pho, at 60 searches a month and none within 5 miles.
+Several of these can run from a truck or a spare room: locksmith, plumber, pressure washing, alterations. Plumbers draw the same 130 searches as barbers, against 10 within 5 miles and 88 within 10 miles. When water spreads across a High Ridge kitchen floor, the only question is which of those 88 the phone shows first.
 Here is every underserved type in both towns.
-Underserved business types in Fenton and High Ridge
-Town Business type Monthly searches Within 5 miles Within 10 miles
-Fenton Vietnamese and pho 60 0 6
-High Ridge Nail salon 290 7 88
-High Ridge Barber shop 130 5 51
-High Ridge Plumber 130 10 88
-High Ridge Locksmith 60 5 42
-High Ridge Ramen shop 50 0 1
-High Ridge Thai restaurant 50 0 9
-High Ridge Pressure washing 50 36 149
-High Ridge Tailor and alterations 40 0 9
-High Ridge Vietnamese and pho 40 0 1
+Underserved business types in Fenton and High Ridge:
+- Fenton: Business type Vietnamese and pho; Monthly searches 60; Within 5 miles 0; Within 10 miles 6
+- High Ridge: Business type Nail salon; Monthly searches 290; Within 5 miles 7; Within 10 miles 88
+- High Ridge: Business type Barber shop; Monthly searches 130; Within 5 miles 5; Within 10 miles 51
+- High Ridge: Business type Plumber; Monthly searches 130; Within 5 miles 10; Within 10 miles 88
+- High Ridge: Business type Locksmith; Monthly searches 60; Within 5 miles 5; Within 10 miles 42
+- High Ridge: Business type Ramen shop; Monthly searches 50; Within 5 miles 0; Within 10 miles 1
+- High Ridge: Business type Thai restaurant; Monthly searches 50; Within 5 miles 0; Within 10 miles 9
+- High Ridge: Business type Pressure washing; Monthly searches 50; Within 5 miles 36; Within 10 miles 149
+- High Ridge: Business type Tailor and alterations; Monthly searches 40; Within 5 miles 0; Within 10 miles 9
+- High Ridge: Business type Vietnamese and pho; Monthly searches 40; Within 5 miles 0; Within 10 miles 1
 Source: Google Ads search volume (12-month average, October 2025 to September 2026) and Google Maps listings (searched October 15-22, 2026), pulled through DataForSEO and analyzed by St Louis Near Me Directory.
-Nail salons draw about 290 searches a month against 7 within 5 miles, more than twice the usual searching per nearby business. Barbers draw 130 searches a month against 5 shops within 5 miles, nearly three times the usual demand per shop. Plumbers draw the same 130 against 10.
-The tailor row is the sharpest: 40 searches a month, none within 5 miles, and more than five times the normal searching per nearby business. Trousers that need hemming before a Saturday wedding mean a drive.
-The food gaps rhyme. Ramen and Thai each draw 50 searches a month in High Ridge and pho draws 40, none of them within 5 miles. Fenton’s one gap is the same bowl: pho, at 60 searches a month and none within 5 miles.
-### Who could fill them
-Several gaps can run from a truck or a spare room: locksmith, plumber, pressure washing, alterations. A plumber already working the area doesn’t need a new shop to cover High Ridge. Google Maps shows 88 plumbers within 10 miles; the question is which one High Ridge sees first.
-For nail salons, barbers and the three restaurant gaps, test before you sign a lease: a booth in an existing shop, a pop-up, a food truck or catering will show whether the searches turn into paying customers.
-Every row is a lead to check, never a promise. Drive the town at the hours you’d be open, call the businesses farther out and ask how far they travel, and ask neighbors where they go now.
-Weighing one of these gaps? Run your own town and business type through the free What’s missing in your town check before you spend a dollar on rent.
-If you’re the barber, nail tech, plumber or locksmith working just outside High Ridge, those searches are already being typed. A Gold listing on St Louis Near Me Directory carries up to 10 categories and 40 location tags, so you can reach High Ridge without a second storefront. No public address is required, so home-based works. It’s under a dollar a day, with a 7-day trial and no charge until day 8. Look over the Gold plan .
-Wondering what AI says when a High Ridge neighbor asks who to call? See who AI names instead of you . Refuse to be invisible.
+### Fenton MO county and High Ridge, side by side
+The two towns hold almost the same number of households, 1,612 and 1,593. Fenton spreads 4,088 people over 6.3 square miles; High Ridge fits 3,714 into 3.8. Housing shows the split: the median owner-occupied home is valued at $374,500 in Fenton and $172,200 in High Ridge.
+By the Bureau of Labor Statistics count, St. Louis County holds 48,684 business establishments and Jefferson County 4,881.
+Fenton and High Ridge at a glance:
+- Population: Fenton 4,088; High Ridge 3,714
+- Households: Fenton 1,612; High Ridge 1,593
+- Area (square miles): Fenton 6.3; High Ridge 3.8
+- Median household income: Fenton $101,000; High Ridge $70,917
+- Per capita income: Fenton $50,479; High Ridge $36,709
+- Median value of owner-occupied homes: Fenton $374,500; High Ridge $172,200
+- County: Fenton St. Louis County; High Ridge Jefferson County
+- Business establishments in that county: Fenton 48,684; High Ridge 4,881
+Sources: Census Reporter profiles of Fenton and High Ridge (ACS 2024 5-year data); US Census Bureau Missouri place codes for the counties; Bureau of Labor Statistics county establishments, first quarter 2026.
 ### Questions people ask about Fenton and High Ridge
 ### What county is 63026 in?
 Two counties. The Census Bureau’s ZIP-to-county file splits ZIP code area 63026 between Jefferson County and St. Louis County, so the ZIP alone doesn’t settle which county an address is in. The city of Fenton itself is in St. Louis County.
@@ -1375,15 +1352,7 @@ By place of birth, less than the region: 3.5% of Fenton residents were born outs
 Fenton has 4,088 residents on 6.3 square miles, according to Census Reporter.
 ### What is the population of High Ridge, Missouri?
 High Ridge has 3,714 residents, per Census Reporter. It’s a Census-designated place in Jefferson County rather than an incorporated city like Fenton.
-How we counted. Demand is Google Ads’ 12-month average of monthly searches via DataForSEO, and supply is Google Maps listings within 5 and 10 miles of each town’s Census center point; underserved means twice the normal searching per nearby business or more, or 40+ a month with none within 5 miles. Full method: St. Louis small business statistics .
-More St. Louis-area numbers:
-- St. Louis small business statistics
-- What’s missing in your town
-- Eureka and Wildwood small business statistics
-- Arnold small business statistics
-- Wentzville small business statistics
-- Florissant small business statistics
-Reporters and researchers: you’re welcome to quote these figures with credit to St Louis Near Me Directory and a link to this page. Need a town or business type we didn’t cover? Call Lane Forman at (314) 756-8500 .
+How we counted. Demand is Google Ads’ 12-month average of monthly searches via DataForSEO, and supply is Google Maps listings within 5 and 10 miles of each town’s Census center point; underserved means twice the normal searching per nearby business or more, or 40+ a month with none within 5 miles. Full method: St. Louis small business statistics.
 
 ## Arnold MO Population: 20,956 and 8 Business Gaps
 Source: https://stlouismissourinearme.com/st-louis-small-business-statistics/arnold-mo
@@ -1521,52 +1490,48 @@ More St. Louis small business data:
 - Small business gaps in Florissant
 Reporters and researchers: you’re welcome to quote these figures with credit to St Louis Near Me Directory and a link to this page. Need a town or business type we didn’t cover? Call Lane Forman at (314) 756-8500 .
 
-## Florissant MO County, Population and Business Gaps
+## Zero Within 5 Miles: Florissant Searches for Indian Food 320 Times a Month
 Source: https://stlouismissourinearme.com/st-louis-small-business-statistics/florissant-mo
-
-### Florissant MO County and Population: St. Louis County, 51,773 People, 7 Business Gaps
-Quick answer Is Florissant, MO a suburb of St. Louis?
+Is Florissant, MO a suburb of St. Louis?
 Yes. Florissant is a historic suburban city in St. Louis County, about 20 miles northwest of downtown St. Louis, according to the City of Florissant. It’s densely packed: Census Reporter counts 51,773 people on 12.6 square miles, or 4,124.8 people per square mile.
-Keep reading ↓
-Zero. That’s the number of Indian restaurants Google Maps shows within 5 miles of Florissant’s center, in a town that searches for one about 320 times a month. Somebody types “indian food near me” into a phone, and the map slides toward another town. Our count found 7 gaps like that in Florissant, a St. Louis County city of 51,773 people. Each of those searches is a neighbor ready to spend. The only open question is whose name comes up.
+Zero. That’s how many Indian restaurants Google Maps shows within 5 miles of Florissant’s center. Somebody gets home off second shift craving butter chicken, the kind you chase around the plate with torn garlic naan, types “indian food near me” and watches the map slide toward another town. Florissant runs that search, and two like it, about 320 times a month. Google Maps finds 10 Indian restaurants within 10 miles, and every one sits past the 5-mile line. So dinner rides home in a paper bag on the passenger seat, the rice steaming up the window before the garage door is open.
+A map can’t point anybody to a kitchen nobody has listed, so it points them out of town. Our count found 7 gaps like that in Florissant, and Indian food is the loudest.
 ### Is Florissant, MO a suburb of St. Louis?
-Yes. Florissant is a historic suburban city in St. Louis County, about 20 miles northwest of downtown St. Louis, according to the City of Florissant . It’s densely packed: Census Reporter counts 51,773 people on 12.6 square miles, or 4,124.8 people per square mile.
-St. Louis County holds 48,068 business establishments by the Bureau of Labor Statistics count. Dense towns run out of room before they run out of wants, and Florissant’s searches show exactly where.
-### Florissant MO county, population and business numbers
-Census estimates show Florissant’s population down 2.4% in the years after the last census. That’s a dip, not a departure. The town’s stores rang up about $977.6 million in retail sales in a single year, by the Census Bureau’s count, and its employer firms include 323 minority-owned and 31 veteran-owned businesses. The total employer-firm count is withheld for not meeting publication standards.
-Florissant, MO at a glance
-Measure Florissant
-County St. Louis County
-Population 51,773
-Land area 12.6 square miles
-People per square mile 4,124.8
-Median household income $65,318
-Population change, April 2020 to July 2024 -2.4%
-Total retail sales about $977.6 million
-Minority-owned employer firms 323
-Veteran-owned employer firms 31
-Business establishments in St. Louis County 48,068
-Sources: the Census Bureau’s Missouri place list (county); Census Reporter (ACS 2024 5-year estimates); U.S. Census Bureau QuickFacts (population change April 2020 to July 2024; retail sales and employer firms for 2022); Bureau of Labor Statistics (St. Louis County, fourth quarter 2025).
-Have a trade, a plan or a side hustle that could fit Florissant? Run the town and your business type through the free What’s missing in your town check. It shows the monthly searches and the businesses within 5 and 10 miles.
-If you’re the handyman, the yoga teacher, the trainer, the tutor or the computer fixer working out of a truck or a spare room, the 40 location tags and up to 10 categories on a Gold listing at St Louis Near Me Directory let you reach Florissant without a second storefront. No public address is required; home-based is welcome. It’s under a dollar a day, with a 7-day trial and no charge until day 8. See what Gold includes . Refuse to be invisible.
+Yes. Florissant is a historic suburban city in St. Louis County, about 20 miles northwest of downtown St. Louis, according to the City of Florissant. It’s densely packed: Census Reporter counts 51,773 people on 12.6 square miles, or 4,124.8 people per square mile.
+### How do you test a Florissant gap before signing a lease?
+A folding table at the Valley of Flowers Festival, the lid coming off the first tray, steam on the air, a stranger back in line for seconds. That’s the cheapest check there is, and it teaches more than a spreadsheet can. A gap is a lead, never a promise. Then the paperwork, in this order:
+Read that catch twice: at a booth, home-prepared food is prohibited, even the curry everybody begs you to bring to the potluck. If the pan still comes back scraped clean, that’s your answer. Know the cook whose butter chicken disappears first at every party? Send them this.
+### Seven things Florissant drives out of town for
+Indian food: 320 searches a month, none within 5 miles, 10 within 10. Every craving ends with car keys or a different dinner.
+Yoga: 110 searches and one studio within 5 miles. The mat stays rolled tight behind the closet door, while searching per nearby studio runs nearly ten times normal.
+Dog boarding: 60 searches, 2 boarding spots within 5 miles. The suitcase comes out, the dog lies down on top of it, and somebody starts calling around. That’s more than four times the normal searching per nearby spot, in a town with a fenced, off-leash dog park in Duchesne Park. Running shoes by the door, unlaced since January: personal trainers clear four times too, 90 searches against 17 within 5 miles.
+Handyman: 220 searches against 78 within 5 miles, still nearly three times the normal rate. The storm door that won’t latch, the faucet ticking all night: whoever has a ladder strapped in a truck bed is halfway to the job already.
+Computer repair and tutoring: 120 repair searches against 20 shops within 5 miles, twice the normal rate, and 40 tutoring searches against 24 tutors. The laptop that won’t wake up the night before the paper is due. The math worksheet on the kitchen table, the eraser rubbed down to the metal. Both trades fit in a bag and run from a client’s kitchen table.
 ### Where Florissant’s searches outrun its businesses
 Seven business types came out underserved by our count.
-Florissant’s underserved business types
-Business type Monthly searches Within 5 miles Within 10 miles
-Indian restaurant 320 0 10
-Handyman 220 78 175
-Computer repair 120 20 66
-Yoga studio 110 1 7
-Personal trainer 90 17 81
-Dog boarding 60 2 19
-Tutoring 40 24 83
+Florissant’s underserved business types:
+- Indian restaurant: Monthly searches 320; Within 5 miles 0; Within 10 miles 10
+- Handyman: Monthly searches 220; Within 5 miles 78; Within 10 miles 175
+- Computer repair: Monthly searches 120; Within 5 miles 20; Within 10 miles 66
+- Yoga studio: Monthly searches 110; Within 5 miles 1; Within 10 miles 7
+- Personal trainer: Monthly searches 90; Within 5 miles 17; Within 10 miles 81
+- Dog boarding: Monthly searches 60; Within 5 miles 2; Within 10 miles 19
+- Tutoring: Monthly searches 40; Within 5 miles 24; Within 10 miles 83
 Sources: Google Ads search volume (12-month average, October 2025 to September 2026) and Google Maps listings (pulled October 15-22, 2026), both through DataForSEO and analyzed by St Louis Near Me Directory for its What’s missing in your town check.
-Indian food: about 320 searches a month, none within 5 miles and 10 within 10. Every one of those cravings ends in a drive or a different dinner. Yoga: 110 searches a month and one studio within 5 miles, nearly ten times the normal searching per nearby studio. Personal trainers and dog boarding each draw more than four times the normal searching per nearby business: 90 searches against 17 trainers, and 60 against 2 boarding spots.
-### Who could fill these gaps
-No lease needed. Handyman work (220 searches a month, nearly three times the normal rate per nearby business), computer repair, tutoring and personal training can all run from a truck, a laptop bag or a client’s living room.
-Storefront, but test first. An Indian restaurant and a yoga studio usually mean a lease. Neither has to start with one: try Indian food as a pop-up, a catering menu or a food truck, and yoga as classes in a rented room or a park. Dog boarding needs room for other people’s dogs, so ask the city what a home setup allows before the first booking.
-Then check it yourself. Drive the town at dinnertime. Call the businesses 10 miles out and ask how far their customers come. Ask neighbors where they go now. A gap is a lead to check, never a promise.
-Every gap here is somebody’s next paycheck. See who AI names instead of you .
+### Florissant MO county, population and business numbers
+Census estimates show Florissant’s population down 2.4% in the years after the last census. That’s a dip, not a departure. The town’s stores rang up about $977.6 million in retail sales in a single year, by the Census Bureau’s count, and its employer firms include 323 minority-owned and 31 veteran-owned businesses. The total employer-firm count is withheld for not meeting publication standards.
+Florissant, MO at a glance:
+- County: St. Louis County
+- Population: 51,773
+- Land area: 12.6 square miles
+- People per square mile: 4,124.8
+- Median household income: $65,318
+- Population change, April 2020 to July 2024: -2.4%
+- Total retail sales: about $977.6 million
+- Minority-owned employer firms: 323
+- Veteran-owned employer firms: 31
+- Business establishments in St. Louis County: 48,684
+Sources: the Census Bureau’s Missouri place list (county); Census Reporter (ACS 2024 5-year estimates); U.S. Census Bureau QuickFacts (population change April 2020 to July 2024; retail sales and employer firms for 2022); Bureau of Labor Statistics (St. Louis County, first quarter 2026).
 ### Questions people ask about Florissant
 ### Is Florissant considered St. Louis city?
 No. The Census Bureau’s place list shows Florissant as its own incorporated city in St. Louis County, with St. Louis city as a separate entry. The City of Florissant puts it about 20 miles northwest of downtown St. Louis.
@@ -1579,14 +1544,6 @@ The Census Bureau’s QuickFacts puts Florissant at 47.9% White alone, 42.3% Bla
 ### What is Florissant, MO known for?
 The city calls itself one of the oldest communities in Missouri, known for its French colonial history, its Old Town district and a strong sense of community.
 How we counted. Demand is Google Ads’ 12-month average of monthly searches, pulled through DataForSEO; supply is Google Maps listings within 5 and 10 miles of the town’s Census center point; underserved means at least twice the normal searching per nearby business, or 40+ searches a month with none within 5 miles. The full method is on our St. Louis small business statistics page.
-More in this series:
-- St. Louis small business statistics
-- What’s missing in your town
-- Eureka and Wildwood small business statistics
-- Fenton and High Ridge small business statistics
-- Arnold small business statistics
-- Wentzville small business statistics
-Reporters and researchers: you’re welcome to quote these figures with credit to St Louis Near Me Directory and a link to this page. Need a town or business type we didn’t cover? Call Lane Forman at (314) 756-8500 .
 
 ## Imperial MO County: Jefferson, Not a City, 16 Business Gaps
 Source: https://stlouismissourinearme.com/st-louis-small-business-statistics/imperial-mo
@@ -1795,51 +1752,46 @@ On housing, the Census Bureau puts median gross rent at $979 a month; owners wit
 ### Is Collinsville, IL a suburb of St. Louis?
 It’s part of greater St. Louis. Collinsville is its own incorporated city, and federal metro definitions count both its counties in the St. Louis, MO-IL metro area.
 
-## Granite City IL County: Madison, 26,549 People, 8 Gaps
+## A Panting Dog, and Only 5 Vets Within 5 Miles of Granite City
 Source: https://stlouismissourinearme.com/st-louis-small-business-statistics/granite-city-il
-
-### Granite City IL County: Madison County, Where 240 Vet Searches a Month Meet 5 Vets Within 5 Miles
-Quick answer Is Granite City in Missouri or Illinois?
+Is Granite City in Missouri or Illinois?
 Granite City is in Illinois. The Census Bureau lists it as an incorporated city in Madison County, IL, and the federal Office of Management and Budget counts Madison County in the St. Louis, MO-IL metro area. It has 26,549 people on 19 square miles and a median household income of $59,205.
-Keep reading ↓
-A dog favoring one back paw. A hem frayed under a boot heel. A yoga mat still rolled tight behind the closet door. Each one starts with a thumb on a phone. In Granite City, vet searches run about 240 a month, 140 of them “vet near me,” and Google Maps shows 5 vets within 5 miles: more than three times the usual demand per vet. It’s one of 8 gaps we found in this Madison County, Illinois city of 26,549 people.
+A dog favoring one back paw. A hem frayed under a boot heel. A yoga mat still rolled tight behind the closet door. Each one starts with a thumb on a phone. In Granite City, vet searches run about 240 a month, 140 of them “vet near me,” and Google Maps shows 5 vets within 5 miles: more than three times the usual demand per vet.
 ### Is Granite City in Missouri or Illinois?
-Illinois. Granite City is an incorporated city in Madison County, Illinois, per the Census Bureau , and the federal Office of Management and Budget counts Madison County in the St. Louis, MO-IL metro area. It has 26,549 people on 19 square miles and a median household income of $59,205, according to Census Reporter .
-### Granite City IL county numbers: the city, then Madison County
-The county runs on solo work. Madison County holds 16,945 businesses with no employees, the van, the spare bedroom, the craft-fair table, against 5,659 locations with a payroll.
-Granite City and Madison County, IL at a glance
-Measure Figure
-Granite City population 26,549
-Land area 19 square miles
-Median household income $59,205
-Owner-occupied homes 72.6%
-Median home value $104,300
-Median gross rent $834 a month
-Employer firms in Granite City 377
-Health care and social assistance revenue in Granite City $207.3 million
-Madison County employer establishments 5,659
-Madison County businesses with no employees 16,945
-Sources: Census Reporter (ACS 2024 5-year estimates) for population, land area and income; Census Bureau QuickFacts for Granite City housing (2020-2024), employer firms (reference year 2022) and health care revenue (2022, reported in thousands of dollars as 207,324); QuickFacts for Madison County for county business counts (2023).
+Illinois. Granite City is an incorporated city in Madison County, Illinois, per the Census Bureau, and the federal Office of Management and Budget counts Madison County in the St. Louis, MO-IL metro area. It has 26,549 people on 19 square miles and a median household income of $59,205, according to Census Reporter.
 ### What Granite City searches for and can’t find close by
-Eight business types came out underserved. Start with the ones that aren’t restaurants.
-Granite City’s underserved services
-Business type Monthly searches Within 5 miles Within 10 miles
-Veterinarian 240 5 42
-Tailor and alterations 60 1 21
-Dog boarding 40 0 17
-Yoga studio 40 0 15
-Personal trainer 40 13 81
-Sources: Google Ads’ 12-month search average (October 2025 to September 2026) and Google Maps listings searched October 15-22, 2026, both via DataForSEO; analysis by St Louis Near Me Directory.
-The vet gap is the real one. It ranks 31st of our top 50 gaps across 109 towns, one of just 5 vet gaps there. The vets exist, 42 within 10 miles. They just aren’t close, and a dog panting in the back seat makes every mile long.
-Tailoring is real but thin. 60 searches a month against one shop within 5 miles runs nearly five times the usual demand, but one opening would change that.
-Three sit at the floor. Boarding, yoga and personal training each draw 40 searches a month, the least we judge at all.
+Eight business types came out underserved. Put the paw, the hem and the mat in one Granite City house, and it holds three of them.
+Granite City’s underserved services:
+- Veterinarian: Monthly searches 240; Within 5 miles 5; Within 10 miles 42
+- Tailor and alterations: Monthly searches 60; Within 5 miles 1; Within 10 miles 21
+- Dog boarding: Monthly searches 40; Within 5 miles 0; Within 10 miles 17
+- Yoga studio: Monthly searches 40; Within 5 miles 0; Within 10 miles 15
+- Personal trainer: Monthly searches 40; Within 5 miles 13; Within 10 miles 81
+Sources: Google Ads and Google Maps via DataForSEO; method below.
+The dog first. The vet gap ranks 31st of our top 50 gaps across 109 towns, one of just 5 vet gaps there.
+And Granite City stays put. 72.6% of homes are owner-occupied, and 88.4% of residents lived in the same house a year earlier. For a house-call vet, that’s a route, not a string of one-offs.
+Then the hem. About 60 searches a month for a tailor, one shop within 5 miles: nearly five times the usual demand. One opening would change it.
+Then the weekend. Boarding and yoga each draw 40 searches a month, the least we judge at all, and nothing within 5 miles answers: the bag is packed, the dog has nowhere close to stay, and the mat stays rolled.
 The other three are restaurants: Indian, Thai and Vietnamese, none within 5 miles.
 ### How to fill one without betting the house
-Some fit in a car or a spare room. A mobile vet makes house calls. A trainer works in living rooms and parks. A tailor needs a sewing machine and a good lamp; a yoga teacher, a room rented by the hour.
-A clinic needs a building. Granite City won’t issue a retail tenant its final certificate of occupancy until it holds a business license. File through the city’s Building and Zoning Department , (618) 452-6218, weekdays 8 a.m.-4 p.m., and ask whether a home setup needs a license too.
-Kick the tires first. Drive past the nearest clinics at closing time and count the cars. Call a few of the 42 farther out and ask which towns their clients drive in from. The numbers are a reason to look, not a reason to sign.
-In BrightLocal’s consumer survey , use of AI tools for local recommendations went from 6% to 45% in a year, and AI can’t recommend a vet it’s never heard of.
-Nobody with a limping dog scrolls far. Put your name where they look .
+A van idling in a driveway, a lamp bent low over a sewing machine in a spare room. Some fit in a car or a spare room. A trainer works in living rooms and parks. A tailor needs a sewing machine and a good lamp; a yoga teacher, a room rented by the hour. Starting small costs less here than across most of the metro: the median Granite City home is worth $104,300, about two-fifths of the metro’s $244,800, and median rent is $834 a month.
+A clinic needs a building. Granite City won’t issue a retail tenant its final certificate of occupancy until it holds a business license.
+Either way, start here:
+Then get on the map before the first appointment. In BrightLocal’s consumer survey, use of AI tools for local recommendations went from 6% to 45% in a year, and AI can’t recommend a vet it’s never heard of. Add your Google Business Profile at business.google.com/add (Google’s steps). No customers at your door? Google’s service-area rules say to remove the address and set up to 20 service areas by city or ZIP code, Granite City among them. Edits may take up to 48 hours to show, so do it before the van rolls.
+### Granite City and Madison County, IL, by the numbers
+The kitchen-table math. Madison County runs on solo work: 16,945 businesses with no employees, the van, the spare bedroom, the craft-fair table, against 5,659 locations with a payroll.
+Granite City and Madison County, IL at a glance:
+- Granite City population: 26,549
+- Land area: 19 square miles
+- Median household income: $59,205
+- Owner-occupied homes: 72.6%
+- Median home value: $104,300
+- Median gross rent: $834 a month
+- Employer firms in Granite City: 377
+- Health care and social assistance revenue in Granite City: $207,324,000
+- Madison County employer establishments: 5,659
+- Madison County businesses with no employees: 16,945
+Sources: Census Reporter (ACS 2024 5-year estimates) for population, land area and income; Census Bureau QuickFacts for Granite City housing (2020-2024), employer firms (reference year 2022) and health care revenue (2022, reported in thousands of dollars as 207,324); QuickFacts for Madison County for county business counts (2023).
 ### Questions people ask about Granite City, Illinois
 ### Is Granite City expensive?
 Not by St. Louis standards. The median home is worth $104,300, about two-fifths of the metro’s $244,800, and median gross rent is $834 a month.
@@ -1848,19 +1800,11 @@ Part of its metro, not the city. Granite City is its own city in Madison County,
 ### What are the racial and ethnic demographics of Granite City, Illinois?
 Census Bureau estimates: 77.1% white alone, 9.3% two or more races, 9.2% Black alone and 1.3% Asian alone. Hispanic or Latino residents, 9.9%, also fall within those groups.
 ### What is the median income in Granite City, Illinois?
-$59,205 per household, about three-quarters of the St. Louis metro’s $80,196, per Census Reporter . Per person, it’s $31,559.
+$59,205 per household, about three-quarters of the St. Louis metro’s $80,196, per Census Reporter. Per person, it’s $31,559.
 ### Is Granite City, Illinois a good place to live?
 It’s a settled town: 88.4% of residents lived in the same house a year earlier. Money is tighter: 14.8% live below the poverty line (give or take 2.6 points), against 10.5% metro-wide.
 ### Method, in two sentences
-We weighed Google Ads’ 12-month search averages, via DataForSEO, against Google Maps listings within 5 and 10 miles of Granite City’s Census center point. A type counts as underserved when searches per nearby business run double the norm or more, or when 40+ monthly searches meet nothing within 5 miles. Full method: our St. Louis small business statistics hub .
-Vet tech, groomer, trainer: still turning over the idea of working for yourself? Before you give notice, run Granite City and your trade through the free What’s missing in your town tool and see how many neighbors search for it.
-The mobile vet, the dog sitter with a fenced yard, the yoga teacher renting a room by the hour, the tailor with a sewing machine: Granite City is already searching for you. A van or a spare room is no obstacle on St Louis Near Me Directory: a Gold listing needs no public address, and its 40 location tags across up to 10 categories let you claim Granite City from wherever you park. Gold is $357 for the whole year, a 7-day trial first, no charge until day 8, cancel anytime. Size up the Gold plan . Refuse to be invisible.
-Keep digging:
-- The metro-wide St. Louis business numbers
-- Check any town for missing businesses
-- What Collinsville searches for
-- Florissant’s gaps on the Missouri side
-Reporters and researchers: you’re welcome to quote these figures with credit to St Louis Near Me Directory and a link to this page. Need a town or business type we didn’t cover? Call Lane Forman at (314) 756-8500 .
+We weighed Google Ads’ 12-month search averages (October 2025 to September 2026), via DataForSEO, against Google Maps listings searched October 15-22, 2026, within 5 and 10 miles of Granite City’s Census center point. A type counts as underserved when searches per nearby business run double the norm or more, or when 40+ monthly searches meet nothing within 5 miles. Full method: our St. Louis small business statistics hub.
 
 ## How to Get My Business on Google, Maps and AI Answers
 Source: https://stlouismissourinearme.com/improve-online-visibility-in-st-louis
