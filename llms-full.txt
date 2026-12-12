@@ -1354,53 +1354,42 @@ Fenton has 4,088 residents on 6.3 square miles, according to Census Reporter.
 High Ridge has 3,714 residents, per Census Reporter. It’s a Census-designated place in Jefferson County rather than an incorporated city like Fenton.
 How we counted. Demand is Google Ads’ 12-month average of monthly searches via DataForSEO, and supply is Google Maps listings within 5 and 10 miles of each town’s Census center point; underserved means twice the normal searching per nearby business or more, or 40+ a month with none within 5 miles. Full method: St. Louis small business statistics.
 
-## Arnold MO Population: 20,956 and 8 Business Gaps
+## Arnold Searches for Indian Food 160 Times a Month. Not One Indian Restaurant Is Within 5 Miles.
 Source: https://stlouismissourinearme.com/st-louis-small-business-statistics/arnold-mo
-
-### Arnold MO Population: 20,956 People, 496 Employer Firms and 8 Business Gaps
-Quick answer How many people are in Arnold, MO?
+How many people are in Arnold, MO?
 Arnold, MO, a city in Jefferson County, has 20,956 people on 11.5 square miles, according to Census Reporter’s American Community Survey profile. That’s 8,394 households with a median household income of $78,370. The Census Bureau counts 496 employer firms in the city, and women own 203 of them.
-Keep reading ↓
-“Massage near me.” Arnold types it into Google about 390 times a month. “Barber shop near me” gets about 320 more. Behind each one is a stiff neck or a shaggy neckline, and a thumb hunting for somebody close. By our count, 8 kinds of business are underserved here, where the searching outruns the shops within 5 miles.
+Friday night, somebody in Arnold is craving butter chicken and blistered garlic naan. Their phone finds no Indian restaurant within 5 miles of Arnold’s center and only 4 within 10, though Arnold searches for one about 160 times a month. “Massage near me” gets typed about 390 times a month and “barber shop near me” about 320 more: a stiff neck after a long shift, a shaggy neckline caught in the rearview. By our count, 8 kinds of business are underserved here, where the searching outruns the shops within 5 miles.
 ### How many people are in Arnold, MO?
 Arnold, MO, a city in Jefferson County, has 20,956 people on 11.5 square miles, according to Census Reporter ’s American Community Survey profile. That’s 8,394 households with a median household income of $78,370. The Census Bureau counts 496 employer firms in the city, and women own 203 of them.
-### Arnold MO population and business numbers
-It’s a town of owners: 79.8% of homes are owner-occupied, at a median value of $220,000, and a homeowner with a dead washer or a muddy carpet calls the repair shop, not a landlord.
-Arnold, MO at a glance
-Measure Arnold
-Population 20,956
-Land area 11.5 square miles
-Households 8,394
-Median household income $78,370
-Owner-occupied homes 79.8%
-Employer firms 496
-Women-owned employer firms 203
-Retail sales per resident $33,634
-Sources: Census Reporter (ACS 2024 5-year estimates) for population, area, households and income; Census Bureau QuickFacts for owner-occupancy (2020-2024), employer firms (reference year 2022) and retail sales per resident (2022).
-Each search ends with somebody’s phone ringing. See who AI names instead of you .
+### What to do this week, before you sign a lease
+A washer stalled mid-cycle at 9 p.m., a hem waiting on pins, a barber chair swept at closing: the work is already here. Most of the paperwork fits at the kitchen table, before the coffee goes cold.
 ### Where Arnold’s searching outruns its shops
-Set against the businesses Google Maps shows nearby, these 8 came out underserved.
-Arnold’s underserved business types
-Business type Monthly searches Within 5 miles Within 10 miles
-Barber shop 460 22 65
-Massage 420 23 111
-Indian restaurant 160 0 4
-Tailor and alterations 80 2 16
-Lawn care 60 79 252
-Appliance repair 50 3 29
-Carpet cleaning 50 13 52
-Yoga studio 50 3 11
-Sources: Google Ads search volume (12-month average, October 2025 to September 2026) and Google Maps listings (searched October 15-22, 2026), both pulled through DataForSEO and analyzed by St Louis Near Me Directory.
+A kitchen chair, pins between the lips, a hem going up an inch at a time. The small trades show the widest ratios. Those 80 tailor searches a month meet 2 tailors within 5 miles, and most of them are “alterations near me”: a bridesmaid dress pinned at the hem, work pants that drag on the floor. Appliance repair runs more than four times the usual demand, 50 searches against 3 shops, and in a town where 79.8% of homes are owner-occupied, the washer stopped mid-cycle belongs to the person standing over it.
 Barbers and massage carry the volume. About 460 searches a month for a barber meet 22 shops within 5 miles, more than two and a half times the usual demand per shop. Massage draws about 420 against 23, roughly twice the usual. These are busy markets running short, not empty ones.
-Indian food has nothing close. Google Maps shows no Indian restaurant within 5 miles of Arnold’s center and 4 within 10, while Arnold searches for one about 160 times a month.
-The small trades show the widest ratios. Tailoring runs more than five times the usual demand per shop, with 80 searches a month and 2 tailors within 5 miles. Appliance repair runs more than four times, with 50 searches and 3 shops.
-BrightLocal found use of ChatGPT and other AI tools for local recommendations jumped from 6% to 45% in a year, and an AI can only name the businesses it can find.
-Got your eye on one of these Arnold gaps? Put your trade through our free What’s missing in your town check before you spend a dollar on a sign.
-If you cut hair, work out knots, hem pants or fix washers anywhere near Arnold, those searches are already happening without you. With up to 10 categories and 40 location tags, one Gold listing on St Louis Near Me Directory lets a shop a few towns over reach Arnold without a second storefront. No public address is required, and home-based is welcome. It’s under a dollar a day, with a 7-day trial and no charge until day 8. Look over the Gold plan . Refuse to be invisible.
-### Who could fill these gaps
-Start with the ones that don’t need a lease. Alterations can begin at a sewing table at home. Appliance repair, carpet cleaning and lawn care run out of a van or a pickup bed. The City of Arnold allows home-based businesses under its zoning code, and a home occupation needs no permit to operate; the owner files an affidavit with the City Clerk that it qualifies as a “No-Impact Business.” A city planner at (636) 282-2378 can tell you whether yours fits.
-Then the ones that want a door. Barbers, massage, yoga and Indian food usually need a room people walk into. Test before you sign: Indian food can start as a pop-up or a catering menu, a barber can rent a chair, a yoga teacher a room by the hour.
-Check the gap before you trust it. Drive it at dinnertime. Call the shops a few towns over and ask how far their customers come. A gap is a lead to check, never a promise.
+Arnold’s underserved business types:
+- Barber shop: Monthly searches 460; Within 5 miles 22; Within 10 miles 65
+- Massage: Monthly searches 420; Within 5 miles 23; Within 10 miles 111
+- Indian restaurant: Monthly searches 160; Within 5 miles 0; Within 10 miles 4
+- Tailor and alterations: Monthly searches 80; Within 5 miles 2; Within 10 miles 16
+- Lawn care: Monthly searches 60; Within 5 miles 79; Within 10 miles 252
+- Appliance repair: Monthly searches 50; Within 5 miles 3; Within 10 miles 29
+- Carpet cleaning: Monthly searches 50; Within 5 miles 13; Within 10 miles 52
+- Yoga studio: Monthly searches 50; Within 5 miles 3; Within 10 miles 11
+Sources: Google Ads search volume (12-month average, October 2025 to September 2026) and Google Maps listings (searched October 15-22, 2026), both pulled through DataForSEO and analyzed by St Louis Near Me Directory.
+### How we counted
+Demand is Google Ads’ 12-month average of monthly searches, via DataForSEO; supply is Google Maps listings within 5 and 10 miles of Arnold’s Census center point. Underserved means at least twice the normal searching per nearby business, or 40+ searches a month with none within 5 miles. A gap is a lead to check, never a promise. Full method: St. Louis small business statistics.
+### Arnold MO population and business numbers
+It’s a town of owners: 79.8% of homes are owner-occupied, at a median value of $220,000, and a homeowner with a muddy carpet calls the cleaner, not a landlord.
+Arnold, MO at a glance:
+- Population: 20,956
+- Land area: 11.5 square miles
+- Households: 8,394
+- Median household income: $78,370
+- Owner-occupied homes: 79.8%
+- Employer firms: 496
+- Women-owned employer firms: 203
+- Retail sales per resident: $33,634
+Sources: Census Reporter (ACS 2024 5-year estimates) for population, area, households and income; Census Bureau QuickFacts for owner-occupancy (2020-2024), employer firms (reference year 2022) and retail sales per resident (2022).
 ### Questions people ask about Arnold
 ### What is the full zip code for Arnold, Missouri?
 63010 is the ZIP on the city’s own address: Arnold City Hall is at 2101 Jeffco Blvd., Arnold, Missouri 63010.
@@ -1412,16 +1401,6 @@ By the Census numbers, 79.8% of homes are owner-occupied, 92.2% of residents liv
 By Census housing figures, median gross rent is $1,112 a month, owners with a mortgage pay a median $1,495 a month, and the median home value, $220,000, is about 90 percent of the St. Louis metro’s $244,800.
 ### What is the racial breakdown of Arnold, Missouri?
 The Census Bureau puts Arnold at 88.9% white alone, 8.4% two or more races, 1.8% Asian alone and 0.2% Black alone. Hispanic or Latino residents, who may be of any race, make up 2.6%.
-### How we counted
-Demand is Google Ads’ 12-month average of monthly searches, via DataForSEO; supply is Google Maps listings within 5 and 10 miles of Arnold’s Census center point. Underserved means at least twice the normal searching per nearby business, or 40+ searches a month with none within 5 miles. Full method: St. Louis small business statistics .
-More from the St. Louis small business numbers:
-- St. Louis small business statistics
-- What’s missing in your town
-- Eureka and Wildwood small business statistics
-- Fenton and High Ridge small business statistics
-- Wentzville small business statistics
-- Florissant small business statistics
-Reporters and researchers: you’re welcome to quote these figures with credit to St Louis Near Me Directory and a link to this page. Need a town or business type we didn’t cover? Call Lane Forman at (314) 756-8500 .
 
 ## Still Driving for Ramen: Wentzville’s 7 Business Gaps
 Source: https://stlouismissourinearme.com/st-louis-small-business-statistics/wentzville-mo
