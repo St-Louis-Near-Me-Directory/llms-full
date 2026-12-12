@@ -936,8 +936,11 @@ One St. Louis business per category, per service area. Availability is confirmed
 
 Law Firms
 Car Dealerships
+Dental Practices
+Med Spas
 Medical & Wellness Clinics
 Home Builders
+High-End Remodeling
 Real Estate Professionals
 Roofing Contractors
 Restaurants & Dining
