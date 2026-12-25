@@ -4387,7 +4387,6 @@ Every local business benefits, but hyperlocal SEO pays off hardest for storefron
 Local SEO for St. Louis businesses - the complete discipline.
 Near-me search optimization - winning the ready-to-act moment.
 Google Business Profile management - your hyperlocal foundation.
-### Watch: be the name on the screen when a neighbor searches
 ### Own Your Neighborhood
 You don’t have to out-market the whole metro - you have to be the obvious choice for the people right around you. See how visible your business is where it counts with a free AI audit, or list your business on a directory built neighborhood by neighborhood across St. Louis.
 ### A Hyperlocal Playbook for St. Louis Neighborhoods
@@ -7612,7 +7611,6 @@ Complete the full profile. Add your website URL, email, hours of operation, prim
 Add extras if offered. EZlocal lets you post coupons, links, and additional details on a free profile - reasonable to fill in, but don’t overthink it.
 Verify and save. Confirm ownership if prompted, then save. Note the login so you can update it later. An out-of-date listing (old address, disconnected phone) is worse than none; it’s the customer standing at your old door on a Saturday, wondering if you closed.
 EZlocal also sells paid plans: Dash Pro at $39 a month syncs your details to 40-plus directories, Dash Premium at $89 a month reaches 300-plus, and expert-managed marketing starts at $199 a month, all billed month to month, with a 14-day trial on Dash Pro (EZlocal’s pricing page; prices change, so check it). For nearly every small business, the free listing captures most of the value. Skip the paid upsell unless you have a specific reason; the free alternatives further down do more for less.
-### Watch: Get Seen and Get More Customers
 ### Where your listing actually goes: free vs. $39 a month
 Part of EZlocal’s pitch is reach, and this is where free ends. The free listing gives you one profile on EZlocal plus a sync to Google. The syndication you hear about, your name, address, phone and category pushed out to 40-plus directories and apps, is the paid Dash Pro plan; 300-plus sites and big data aggregators like Foursquare come with Dash Premium. That syndication is the real reason people pay: not because customers browse EZlocal, but because it keeps your information consistent across a lot of places at once. The flip side is the same coin: if you enter the wrong details, you’ve now syndicated an error to a lot of places at once. That’s why the “enter your NAP exactly” step matters more than any other - garbage in, garbage everywhere.
 ### The verdict, small enough for an index card
@@ -8714,7 +8712,6 @@ Now turn the table around. If yours is the certified firm, that directory is the
 That’s the room the recycled list sites never walk you into. They rank fifty national directories by size and call it advice. The bulk-listing callers offer a hundred sites at once for one small monthly charge, and nobody on the line asks who your buyers are. Both count sites. Neither counts the person at the folding table, the one who’s already down to choosing.
 ### Which business directory is best?
 The best business directory is the one your customers open when they’re choosing. For almost every business that starts with a complete Google Business Profile, then the one or two sites your trade lives on, like Healthgrades for doctors, Avvo for lawyers or Angi for home services. In St. Louis, certified minority- and women-owned contractors have one more worth claiming: the city’s Directory of Certified Businesses.
-### Watch: Show Up in the Right Places Online
 ### Three St. Louis lists, and what each form asks for
 None of these show up on the national top-ten pages. Each one asks for something different, and the forms say exactly what.
 The city’s certified list. The CertifySTL page has a Get Certified or Renew Certification link, a Supporting Document Checklist and a New Application Affidavit, and after that an Annual No Change Affidavit. The form is built around one question of control: a woman-owned business, for example, is one where the owner actively oversees its daily operations and controls the majority (51%+) share. Questions go to certification@stlouis-mo.gov or 314.327.7234.
@@ -8813,7 +8810,6 @@ The listing sites that actually matter
 Our EZlocal business listing guide
 The listing sites that matter most in your industry
 Our directory listings service, if you’d rather hand the whole job off
-### Watch: How Thousands of MO & IL Businesses Get Discovered and Grow
 ### Frequently Asked Questions
 ### Q. How to get listed on Yahoo local?
 A.  Yahoo Local at local.yahoo.com sorts its listings by city and trade, so look for your business there. If a page exists, click “Is this your business? Verify your listing,” which takes you to The Real Yellow Pages to claim it for free; your updates are shared with Yahoo. If you can’t find yourself, use the link on that claim page for businesses it can’t find.
@@ -16770,7 +16766,6 @@ Plenty of owners start by managing their own profile - and the basics are genuin
 The challenge is consistency. GBP rewards ongoing attention - weekly posts, same-day review responses, monthly audits, seasonal updates - and that’s exactly what slips when you’re busy running the business. A profile that started strong but went quiet six months ago sends the wrong signal to both customers and Google.
 St Louis Near Me Directory is an Internet Marketing Service, Marketing Agency and SEO Agency in Maryland Heights, Missouri, and that’s where handing it off makes sense. Our Platinum plan includes a full GBP audit and cleanup, then ongoing optimization and posting - plus AI answer tool coverage and social syncing - so the work actually happens on schedule. The Diamond plan layers on full reputation and review management on top. For businesses ready to own their niche in their service area, the Authority tier is available by Eligibility Review to make sure we’re a mutual fit.
 Do it yourself or hand it off - either way, the principle holds: an active, accurate profile beats a neglected one every time.
-### Watch: The One SEO Tool St. Louis Businesses Actually Need
 ### Your Path Forward
 Proactive Google Business Profile management is indispensable for St. Louis businesses competing in local search. With 71% of consumers turning to Google to find a local business and standards for reviews and freshness rising every year, an active, accurate profile is one of the highest-return things you can maintain - measured in real calls, direction requests, and foot traffic.
 A restaurant on The Hill and a service business fielding calls from Kirkwood to St. Charles share the same digital storefront: their Google Business Profile. Manage it well, pair it with a strong directory presence, and the payoff shows up as calls, bookings, and repeat customers.
@@ -133431,11 +133426,11 @@ A.  Money set aside only for the things you can’t see coming: a car repair, a 
 ### Q. How much should I save if I make $3,000 a month?
 A.  If $3,000 is take-home, 50/30/20 says $600. Whether that’s realistic depends on rent. A one-bedroom at HUD’s $1,104 metro figure is 37% of that check, so a realistic start might be $150 to $300 a month, moved automatically on payday, until a $1,000 starter fund is built. Then raise it each time a debt is paid off.
 
-## Your Schnucks Total Won't Shrink When Inflation Falls
+## Your Grocery Total Won't Shrink When Inflation Falls
 Source: https://stlouismissourinearme.com/blog/what-causes-inflation-st-louis-fed
 ### Quick answer: Why are prices increasing?
 Prices rise for three main reasons: shoppers and businesses try to buy more than the economy can produce (demand-pull), costs like fuel, materials and wages climb and get passed along (cost-push), and people expect higher prices and act on it. A sudden jump in one item, like gas or eggs, often traces to a supply problem.
-Your Schnucks receipt curls off the printer, still warm, and the total at the bottom is bigger than last time. Same milk. Same eggs. Same loaf of bread riding the belt. Every beep sounds the same. The number doesn’t.
+Your grocery receipt curls off the printer, still warm, and the total at the bottom is bigger than last time. Same milk. Same eggs. Same loaf of bread riding the belt. Every beep sounds the same. The number doesn’t.
 The reason has a St. Louis address: District 8 of the country’s 12 Federal Reserve Districts. The St. Louis Fed’s Page One Economics puts it plainly: when the inflation rate decreases, prices do not.
 Say your gallon of milk climbed from $3 to $4 during a rough stretch. If inflation cools from 6% to 2%, the milk doesn’t slide back to $3. It goes to about $4.08 next year instead of $4.24. A headline that says inflation fell is not a promise your receipt will shrink.
 Today the St. Louis Fed’s research department runs FRED, a data site it has kept since the early 1990s that now holds hundreds of thousands of economic data series. The same price charts economists pull up are sitting right there. You can look up how fast prices are rising in St. Louis in about two minutes.
